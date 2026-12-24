@@ -1,0 +1,15 @@
+{
+  "run_id": "3501e29ca405_be371d2f4e",
+  "threshold": 0.5,
+  "preferred": "RGB_Delta",
+  "epochs": {
+    "RGB_Delta": 25,
+    "Centered_Delta": 29,
+    "Centered_Delta_HN": 30
+  },
+  "hashes": {
+    "RGB_Delta": "10ca52b2430ca83f63601abc2b981e36e050dcee2b33b9c22d16a59fc294188b",
+    "Centered_Delta": "7ed0ef13dc215f1071b20f9398a842beedaae3f7934b2ce8cf25d470e23e6d56",
+    "Centered_Delta_HN": "d2373bd2351e828d8afb439013c5fa4c78aab0cd9cc3153ce105fe2cbdd02fb4"
+  }
+}

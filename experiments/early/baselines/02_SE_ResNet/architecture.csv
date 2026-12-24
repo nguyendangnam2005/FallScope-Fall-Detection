@@ -1,0 +1,9 @@
+﻿layer,input_shape,output_shape,parameters
+encoder.stem,"(16, 4, 160, 160)","(16, 32, 80, 80)",1216
+encoder.stage1,"(16, 32, 80, 80)","(16, 32, 80, 80)",19112
+encoder.stage2,"(16, 32, 80, 80)","(16, 64, 40, 40)",133904
+encoder.stage3,"(16, 64, 40, 40)","(16, 128, 20, 20)",529936
+encoder.stage4,"(16, 128, 20, 20)","(16, 256, 10, 10)",927504
+temporal.local,"(1, 256, 16)","(1, 128, 16)",98560
+temporal.context,"(1, 128, 16)","(1, 128, 16)",49408
+temporal.classifier,"(1, 384)","(1, 2)",770

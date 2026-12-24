@@ -1,0 +1,19 @@
+﻿model,layer,shape,params
+Hai nhánh V13,stem,"(24, 80, 80)",1128
+Hai nhánh V13,stage1,"(32, 40, 40)",17088
+Hai nhánh V13,stage2,"(64, 20, 20)",131712
+Hai nhánh V13,stage3,"(128, 10, 10)",525568
+Hai nhánh V13,pool,"(128, 1, 1)",0
+Hai nhánh V13,head,512 → 2,1026
+Hai nhánh + HN,stem,"(24, 80, 80)",1128
+Hai nhánh + HN,stage1,"(32, 40, 40)",17088
+Hai nhánh + HN,stage2,"(64, 20, 20)",131712
+Hai nhánh + HN,stage3,"(128, 10, 10)",525568
+Hai nhánh + HN,pool,"(128, 1, 1)",0
+Hai nhánh + HN,head,512 → 2,1026
+Hai nhánh + HN + Rank,stem,"(24, 80, 80)",1128
+Hai nhánh + HN + Rank,stage1,"(32, 40, 40)",17088
+Hai nhánh + HN + Rank,stage2,"(64, 20, 20)",131712
+Hai nhánh + HN + Rank,stage3,"(128, 10, 10)",525568
+Hai nhánh + HN + Rank,pool,"(128, 1, 1)",0
+Hai nhánh + HN + Rank,head,512 → 2,1026

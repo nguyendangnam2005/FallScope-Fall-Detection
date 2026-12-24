@@ -1,0 +1,5 @@
+﻿clip_path,label,changes,spread,Temporal_p,Stack_p,Dilate2_p,Pyramid_p,Multi_p,MultiSE_p
+dataset_clips/val/nofall/Le2i_val_Home02_video47_clip2.mp4,0,True,0.5214511,0.39060658,0.4166631,0.31524828,0.79036856,0.2689174,0.3378245
+dataset_clips/val/fall/CAUCAFall_val_S8_FallForwardS8_clip1.mp4,1,True,0.39155167,0.38961208,0.5555558,0.53783035,0.78116375,0.587026,0.46933785
+dataset_clips/val/fall/GMDCSA24_val_Subject3_Fall_10_clip1.mp4,1,True,0.3786144,0.4099588,0.4052575,0.38299206,0.39025798,0.5982865,0.21967211
+dataset_clips/val/nofall/GMDCSA24_val_Subject3_ADL_22_clip1.mp4,0,True,0.31254148,0.6683393,0.48305398,0.52987164,0.6488558,0.72564864,0.41310716

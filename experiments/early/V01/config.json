@@ -1,0 +1,48 @@
+{
+  "experiment": "rgb_ordered_v1",
+  "manifest_sha256": "aeff9c565d6fbb363ce0fc2fcb6697bfae3f0a01f2fff7542211018cefb940c1",
+  "quick": false,
+  "seed": 42,
+  "frames": 20,
+  "side": 160,
+  "bins": 4,
+  "batch": 8,
+  "epochs": 30,
+  "lr": 0.0002,
+  "weight_decay": 0.0005,
+  "dropout": 0.3,
+  "smooth": 0.05,
+  "threshold": 0.5,
+  "mean": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "std": [
+    0.229,
+    0.224,
+    0.225
+  ],
+  "classes": [
+    "No-Fall",
+    "Fall"
+  ],
+  "amp": true,
+  "optimizer": "AdamW",
+  "schedule": "cosine",
+  "resize": "letterbox",
+  "models": {
+    "M1": "ResNet tự xây",
+    "M2": "ResNet tự xây + SE",
+    "M3": "ResNet-18 từ đầu",
+    "M4": "ResNet-18 fine-tune"
+  },
+  "run_id": "f3b6677e24d0",
+  "hardware": "Tesla T4",
+  "torch": "2.11.0+cu130",
+  "torchvision": "0.26.0+cu130",
+  "opencv": "4.14.0",
+  "sklearn": "1.6.1",
+  "numpy": "2.1.3",
+  "pandas": "2.3.3"
+}

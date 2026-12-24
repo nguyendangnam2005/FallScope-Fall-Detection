@@ -1,0 +1,2 @@
+﻿clip_path,video_id,source,group_key,label,Dual_p,Dual_pred,Dual_error,Dual_HN_p,Dual_HN_pred,Dual_HN_error,Dual_HN_Rank_p,Dual_HN_Rank_pred,Dual_HN_Rank_error,Dual_case,Dual_HN_case,Dual_HN_Rank_case,Dual_to_Dual_HN_change,Dual_HN_to_Dual_HN_Rank_change,Dual_to_Dual_HN_Rank_change
+dataset_clips/val/nofall/CAUCAFall_val_S8_PickupobjectS8_clip1.mp4,S8_PickupobjectS8,CAUCAFall,CAUCAFall/S8,0,0.53833103,1,1,0.49045488,0,0,0.48422763,0,0,FP,TN,TN,Sửa được,Cùng đúng,Sửa được

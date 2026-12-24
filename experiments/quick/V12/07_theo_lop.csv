@@ -1,0 +1,7 @@
+﻿model,label,precision,recall,f1,support
+RGB_Delta,No-Fall,0.5,1.0,0.6666666666666666,5
+RGB_Delta,Fall,0.0,0.0,0.0,5
+Centered_Delta,No-Fall,0.5,1.0,0.6666666666666666,5
+Centered_Delta,Fall,0.0,0.0,0.0,5
+Centered_Delta_HN,No-Fall,0.5,1.0,0.6666666666666666,5
+Centered_Delta_HN,Fall,0.0,0.0,0.0,5

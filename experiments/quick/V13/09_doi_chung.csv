@@ -1,0 +1,4 @@
+﻿pair,fixed,regressed,delta_accuracy_pp,delta_macro_f1_pp,delta_recall_pp,delta_FN,delta_FP,bootstrap_low_pp,bootstrap_high_pp,mcnemar_p_clip
+Hai nhánh + TSM − Hai nhánh,0,0,0.0,0.0,0.0,0,0,0.0,0.0,1.0
+Hai nhánh + TSM + tắt RGB − Hai nhánh + TSM,3,2,9.999999999999998,26.666666666666668,60.0,-3,2,17.156862745098035,35.25641025641025,1.0
+Hai nhánh + TSM + tắt RGB − Hai nhánh,3,2,9.999999999999998,26.666666666666668,60.0,-3,2,17.156862745098035,35.25641025641025,1.0

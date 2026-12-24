@@ -1,0 +1,7 @@
+﻿model,p_fall,predicted,precision_label,precision_selected
+Temporal V15,0.43578314781188965,No-Fall,No-Fall,False
+Hai khối liên tiếp,0.4367509186267853,No-Fall,No-Fall,False
+Hai khối giãn,0.4368419647216797,No-Fall,No-Fall,True
+Ba khối giãn,0.43665453791618347,No-Fall,No-Fall,False
+Đa tỉ lệ,0.435273140668869,No-Fall,No-Fall,False
+Đa tỉ lệ + SE,0.4352726936340332,No-Fall,No-Fall,False

@@ -1,0 +1,91 @@
+{
+  "experiment": "rgb_motion_tsm_se_temporal_v4_full",
+  "manifest_sha256": "aeff9c565d6fbb363ce0fc2fcb6697bfae3f0a01f2fff7542211018cefb940c1",
+  "quick": false,
+  "seed": 42,
+  "frames": 20,
+  "side": 160,
+  "bins": 4,
+  "batch": 8,
+  "epochs": 30,
+  "lr": 0.0002,
+  "weight_decay": 0.0005,
+  "dropout": 0.3,
+  "smooth": 0.05,
+  "threshold": 0.5,
+  "mean": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "std": [
+    0.229,
+    0.224,
+    0.225
+  ],
+  "classes": [
+    "No-Fall",
+    "Fall"
+  ],
+  "amp": true,
+  "optimizer": "AdamW",
+  "schedule": "cosine",
+  "resize": "letterbox",
+  "models": {
+    "M1": "ResNet chuyển động",
+    "M2": "ResNet + SE (clip) + Temporal Attention",
+    "M3": "ResNet-18 từ đầu",
+    "M4": "ResNet-18 fine-tune"
+  },
+  "temporal": {
+    "enabled": true,
+    "hidden": 16,
+    "mix": 0.5,
+    "descriptor": "LayerNorm + signed frame difference"
+  },
+  "custom": {
+    "widths": [
+      32,
+      64,
+      128,
+      256
+    ],
+    "blocks": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "rgb_drop": 0.15,
+    "temporal_shift_stages": [
+      2,
+      3,
+      4
+    ],
+    "shift_divisor": 8,
+    "se_reduction": 16,
+    "se_sites": [
+      "stage3.1",
+      "stage4.1"
+    ],
+    "se_mode": "clip",
+    "gate": "2*sigmoid, zero last FC"
+  },
+  "run_id": "29bfce0c4f6b_267081a305",
+  "config_id": "29bfce0c4f6b",
+  "validation_only": false,
+  "fresh_training": true,
+  "models_run": {
+    "M1": "ResNet chuyển động",
+    "M2": "ResNet + SE (clip) + Temporal Attention",
+    "M3": "ResNet-18 từ đầu",
+    "M4": "ResNet-18 fine-tune"
+  },
+  "hardware": "Tesla T4",
+  "torch": "2.11.0+cu130",
+  "torchvision": "0.26.0+cu130",
+  "opencv": "4.14.0",
+  "sklearn": "1.6.1",
+  "numpy": "2.1.3",
+  "pandas": "2.3.3"
+}

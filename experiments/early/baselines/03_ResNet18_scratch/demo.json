@@ -1,0 +1,10 @@
+{
+  "file": "CAUCAFall_test_S10_FallBackwardsS10_clip1.mp4",
+  "p_no_fall": 0.0006738497177138925,
+  "p_fall": 0.999326229095459,
+  "prediction": 1,
+  "threshold": 0.5,
+  "label": "Té ngã",
+  "elapsed_ms": 77.7,
+  "true_label": 1
+}

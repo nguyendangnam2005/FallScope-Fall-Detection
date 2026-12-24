@@ -1,0 +1,85 @@
+{
+  "experiment": "v12_center_hard_negative",
+  "manifest_sha256": "aeff9c565d6fbb363ce0fc2fcb6697bfae3f0a01f2fff7542211018cefb940c1",
+  "quick": true,
+  "seed": 42,
+  "frames": 20,
+  "side": 160,
+  "bins": 4,
+  "batch": 8,
+  "epochs": 3,
+  "lr": 0.0002,
+  "weight_decay": 0.0005,
+  "dropout": 0.3,
+  "smooth": 0.05,
+  "threshold": 0.5,
+  "mean": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "std": [
+    0.229,
+    0.224,
+    0.225
+  ],
+  "classes": [
+    "No-Fall",
+    "Fall"
+  ],
+  "amp": false,
+  "optimizer": "AdamW",
+  "schedule": "cosine",
+  "resize": "letterbox",
+  "models": {
+    "RGB_Delta": "RGB + Δ",
+    "Centered_Delta": "Trừ ảnh TB + Δ",
+    "Centered_Delta_HN": "Trừ ảnh TB + Δ + HN"
+  },
+  "train_order": [
+    "RGB_Delta",
+    "Centered_Delta",
+    "Centered_Delta_HN"
+  ],
+  "custom": {
+    "stem": 24,
+    "kernel": 3,
+    "widths": [
+      32,
+      64,
+      128
+    ],
+    "blocks": [
+      1,
+      2,
+      2
+    ],
+    "temporal_pool": "SegmentMean",
+    "centered": [
+      "Centered_Delta",
+      "Centered_Delta_HN"
+    ],
+    "delta": true,
+    "pretrained": false,
+    "hard_negative": "Centered_Delta_HN",
+    "hn_start": 1,
+    "hn_ramp": 1,
+    "hn_strength": 2.0
+  },
+  "run_id": "f85cc938c6b4_1ac3e67fa9",
+  "config_id": "f85cc938c6b4",
+  "validation_only": false,
+  "fresh_training": true,
+  "models_run": {
+    "RGB_Delta": "RGB + Δ",
+    "Centered_Delta": "Trừ ảnh TB + Δ",
+    "Centered_Delta_HN": "Trừ ảnh TB + Δ + HN"
+  },
+  "hardware": "CPU",
+  "torch": "2.9.1+cpu",
+  "torchvision": "0.24.1+cpu",
+  "opencv": "4.13.0",
+  "sklearn": "1.8.0",
+  "numpy": "2.4.4",
+  "pandas": "2.3.3"
+}

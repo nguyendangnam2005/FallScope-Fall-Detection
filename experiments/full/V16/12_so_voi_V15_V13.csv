@@ -1,0 +1,73 @@
+﻿reference,model,source,n,old_FP,FP,fixed_FP,new_FP,old_FN,FN,fixed_FN,new_FN,delta_macro_f1_pp
+V13_Dual,Temporal V15,All,217,16,14,2,0,1,1,0,0,1.0083135643244256
+V13_Dual,Temporal V15,CAUCAFall,20,0,0,0,0,0,0,0,0,0.0
+V13_Dual,Temporal V15,GMDCSA24,52,12,10,2,0,0,0,0,0,3.691336150106761
+V13_Dual,Temporal V15,Le2i,48,0,0,0,0,0,0,0,0,0.0
+V13_Dual,Temporal V15,MCFD,80,0,0,0,0,1,1,0,0,0.0
+V13_Dual,Temporal V15,URFD,17,4,4,0,0,0,0,0,0,0.0
+V13_Dual,Hai khối liên tiếp,All,217,16,16,3,3,1,2,0,1,-0.5773122496029792
+V13_Dual,Hai khối liên tiếp,CAUCAFall,20,0,1,0,1,0,0,0,0,-5.012531328320802
+V13_Dual,Hai khối liên tiếp,GMDCSA24,52,12,9,3,0,0,1,0,1,3.419027813282305
+V13_Dual,Hai khối liên tiếp,Le2i,48,0,0,0,0,0,0,0,0,0.0
+V13_Dual,Hai khối liên tiếp,MCFD,80,0,1,0,1,1,1,0,0,-1.905749874968743
+V13_Dual,Hai khối liên tiếp,URFD,17,4,5,0,1,0,0,0,0,-5.538847117794488
+V13_Dual,Hai khối giãn,All,217,16,14,4,2,1,4,0,3,-0.7444975780215968
+V13_Dual,Hai khối giãn,CAUCAFall,20,0,0,0,0,0,1,0,1,-5.012531328320802
+V13_Dual,Hai khối giãn,GMDCSA24,52,12,8,4,0,0,2,0,2,3.0758058470764627
+V13_Dual,Hai khối giãn,Le2i,48,0,1,0,1,0,0,0,0,-2.704225352112677
+V13_Dual,Hai khối giãn,MCFD,80,0,1,0,1,1,1,0,0,-1.905749874968743
+V13_Dual,Hai khối giãn,URFD,17,4,4,0,0,0,0,0,0,0.0
+V13_Dual,Ba khối giãn,All,217,16,18,2,4,1,1,0,0,-0.9938541071514706
+V13_Dual,Ba khối giãn,CAUCAFall,20,0,1,0,1,0,0,0,0,-5.012531328320802
+V13_Dual,Ba khối giãn,GMDCSA24,52,12,11,2,1,0,0,0,0,1.8440497265491573
+V13_Dual,Ba khối giãn,Le2i,48,0,1,0,1,0,0,0,0,-2.704225352112677
+V13_Dual,Ba khối giãn,MCFD,80,0,0,0,0,1,1,0,0,0.0
+V13_Dual,Ba khối giãn,URFD,17,4,5,0,1,0,0,0,0,-5.538847117794488
+V13_Dual,Đa tỉ lệ,All,217,16,18,2,4,1,3,0,2,-2.1503778025517173
+V13_Dual,Đa tỉ lệ,CAUCAFall,20,0,1,0,1,0,1,0,1,-9.999999999999998
+V13_Dual,Đa tỉ lệ,GMDCSA24,52,12,10,2,0,0,1,0,1,1.5812147300349078
+V13_Dual,Đa tỉ lệ,Le2i,48,0,0,0,0,0,0,0,0,0.0
+V13_Dual,Đa tỉ lệ,MCFD,80,0,2,0,2,1,1,0,0,-3.7260567826280067
+V13_Dual,Đa tỉ lệ,URFD,17,4,5,0,1,0,0,0,0,-5.538847117794488
+V13_Dual,Đa tỉ lệ + SE,All,217,16,12,5,1,1,5,0,4,-0.32253736667579025
+V13_Dual,Đa tỉ lệ + SE,CAUCAFall,20,0,1,0,1,0,1,0,1,-9.999999999999998
+V13_Dual,Đa tỉ lệ + SE,GMDCSA24,52,12,7,5,0,0,3,0,3,2.6546535344767808
+V13_Dual,Đa tỉ lệ + SE,Le2i,48,0,0,0,0,0,0,0,0,0.0
+V13_Dual,Đa tỉ lệ + SE,MCFD,80,0,0,0,0,1,1,0,0,0.0
+V13_Dual,Đa tỉ lệ + SE,URFD,17,4,4,0,0,0,0,0,0,0.0
+V15_Temporal,Temporal V15,All,217,14,14,0,0,1,1,0,0,0.0
+V15_Temporal,Temporal V15,CAUCAFall,20,0,0,0,0,0,0,0,0,0.0
+V15_Temporal,Temporal V15,GMDCSA24,52,10,10,0,0,0,0,0,0,0.0
+V15_Temporal,Temporal V15,Le2i,48,0,0,0,0,0,0,0,0,0.0
+V15_Temporal,Temporal V15,MCFD,80,0,0,0,0,1,1,0,0,0.0
+V15_Temporal,Temporal V15,URFD,17,4,4,0,0,0,0,0,0,0.0
+V15_Temporal,Hai khối liên tiếp,All,217,14,16,1,3,1,2,0,1,-1.5856258139274049
+V15_Temporal,Hai khối liên tiếp,CAUCAFall,20,0,1,0,1,0,0,0,0,-5.012531328320802
+V15_Temporal,Hai khối liên tiếp,GMDCSA24,52,10,9,1,0,0,1,0,1,-0.2723083368244561
+V15_Temporal,Hai khối liên tiếp,Le2i,48,0,0,0,0,0,0,0,0,0.0
+V15_Temporal,Hai khối liên tiếp,MCFD,80,0,1,0,1,1,1,0,0,-1.905749874968743
+V15_Temporal,Hai khối liên tiếp,URFD,17,4,5,0,1,0,0,0,0,-5.538847117794488
+V15_Temporal,Hai khối giãn,All,217,14,14,2,2,1,4,0,3,-1.7528111423460224
+V15_Temporal,Hai khối giãn,CAUCAFall,20,0,0,0,0,0,1,0,1,-5.012531328320802
+V15_Temporal,Hai khối giãn,GMDCSA24,52,10,8,2,0,0,2,0,2,-0.6155303030302983
+V15_Temporal,Hai khối giãn,Le2i,48,0,1,0,1,0,0,0,0,-2.704225352112677
+V15_Temporal,Hai khối giãn,MCFD,80,0,1,0,1,1,1,0,0,-1.905749874968743
+V15_Temporal,Hai khối giãn,URFD,17,4,4,0,0,0,0,0,0,0.0
+V15_Temporal,Ba khối giãn,All,217,14,18,0,4,1,1,0,0,-2.0021676714758962
+V15_Temporal,Ba khối giãn,CAUCAFall,20,0,1,0,1,0,0,0,0,-5.012531328320802
+V15_Temporal,Ba khối giãn,GMDCSA24,52,10,11,0,1,0,0,0,0,-1.8472864235576036
+V15_Temporal,Ba khối giãn,Le2i,48,0,1,0,1,0,0,0,0,-2.704225352112677
+V15_Temporal,Ba khối giãn,MCFD,80,0,0,0,0,1,1,0,0,0.0
+V15_Temporal,Ba khối giãn,URFD,17,4,5,0,1,0,0,0,0,-5.538847117794488
+V15_Temporal,Đa tỉ lệ,All,217,14,18,0,4,1,3,0,2,-3.158691366876143
+V15_Temporal,Đa tỉ lệ,CAUCAFall,20,0,1,0,1,0,1,0,1,-9.999999999999998
+V15_Temporal,Đa tỉ lệ,GMDCSA24,52,10,10,0,0,0,1,0,1,-2.110121420071853
+V15_Temporal,Đa tỉ lệ,Le2i,48,0,0,0,0,0,0,0,0,0.0
+V15_Temporal,Đa tỉ lệ,MCFD,80,0,2,0,2,1,1,0,0,-3.7260567826280067
+V15_Temporal,Đa tỉ lệ,URFD,17,4,5,0,1,0,0,0,0,-5.538847117794488
+V15_Temporal,Đa tỉ lệ + SE,All,217,14,12,3,1,1,5,0,4,-1.330850931000216
+V15_Temporal,Đa tỉ lệ + SE,CAUCAFall,20,0,1,0,1,0,1,0,1,-9.999999999999998
+V15_Temporal,Đa tỉ lệ + SE,GMDCSA24,52,10,7,3,0,0,3,0,3,-1.0366826156299802
+V15_Temporal,Đa tỉ lệ + SE,Le2i,48,0,0,0,0,0,0,0,0,0.0
+V15_Temporal,Đa tỉ lệ + SE,MCFD,80,0,0,0,0,1,1,0,0,0.0
+V15_Temporal,Đa tỉ lệ + SE,URFD,17,4,4,0,0,0,0,0,0,0.0

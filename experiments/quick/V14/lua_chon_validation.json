@@ -1,0 +1,23 @@
+{
+  "run_id": "8b276d71343c_30a59e55e2",
+  "threshold": 0.5,
+  "secondary": {
+    "Dual": 0.5,
+    "Dual_HN": 0.5,
+    "Dual_HN_Rank": 0.5
+  },
+  "preferred": "Dual_HN",
+  "precision_key": "Dual_HN",
+  "precision_fallback": true,
+  "min_val_tp": 0,
+  "epochs": {
+    "Dual": 3,
+    "Dual_HN": 3,
+    "Dual_HN_Rank": 3
+  },
+  "hashes": {
+    "Dual": "b19fb4b211bc4daa30e683314e4088d6c1c58a03898cb7fa8e313f82b1fed100",
+    "Dual_HN": "25a885c2a1fa3c69295ecf7f2bb4732e2dc3f23daa6e61472696c76adbc6730d",
+    "Dual_HN_Rank": "a040f0fde2cea3873996b467c762417d4d54553c30ad648476184ac7c283218d"
+  }
+}

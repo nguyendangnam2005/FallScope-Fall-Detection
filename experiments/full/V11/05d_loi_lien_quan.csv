@@ -1,0 +1,4 @@
+﻿model,mcfd_n,mcfd_fn,gmd_n,gmd_fp,urfd_n,urfd_fp
+ResNet RGB,32,10,46,12,8,2
+ResNet Δ1,32,13,46,4,8,1
+ResNet Δ1 + Δ4,32,12,46,6,8,1

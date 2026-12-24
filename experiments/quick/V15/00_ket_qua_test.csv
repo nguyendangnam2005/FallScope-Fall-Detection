@@ -1,0 +1,7 @@
+﻿model,name,best_epoch,n,correct,TN,FP,FN,TP,test_accuracy_pct,test_macro_f1_pct,test_precision_fall_pct,test_recall_fall_pct,test_f1_fall_pct,test_roc_auc_pct
+Dual,Đối chứng 5 khối,3,10,5,5,0,5,0,50.0,33.33333333333333,0.0,0.0,0.0,64.0
+Shallow,Gọn 3 khối,2,10,5,2,3,2,3,50.0,49.494949494949495,50.0,60.0,54.54545454545454,60.0
+Deep,Sâu 7 khối,3,10,4,1,4,2,3,40.0,37.5,42.857142857142854,60.0,50.0,40.0
+Dilated,Tích chập giãn,2,10,5,5,0,5,0,50.0,33.33333333333333,0.0,0.0,0.0,68.0
+Temporal,Residual thời gian,3,10,5,5,0,5,0,50.0,33.33333333333333,0.0,0.0,0.0,64.0
+AttnPool,Gộp có chú ý,3,10,5,5,0,5,0,50.0,33.33333333333333,0.0,0.0,0.0,64.0

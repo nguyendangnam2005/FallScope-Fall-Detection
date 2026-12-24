@@ -1,0 +1,13 @@
+﻿model,label,precision,recall,f1,support
+Temporal,No-Fall,0.5,1.0,0.6666666666666666,5
+Temporal,Fall,0.0,0.0,0.0,5
+Stack,No-Fall,0.5,1.0,0.6666666666666666,5
+Stack,Fall,0.0,0.0,0.0,5
+Dilate2,No-Fall,0.5,1.0,0.6666666666666666,5
+Dilate2,Fall,0.0,0.0,0.0,5
+Pyramid,No-Fall,0.5,1.0,0.6666666666666666,5
+Pyramid,Fall,0.0,0.0,0.0,5
+Multi,No-Fall,0.5,1.0,0.6666666666666666,5
+Multi,Fall,0.0,0.0,0.0,5
+MultiSE,No-Fall,0.5,1.0,0.6666666666666666,5
+MultiSE,Fall,0.0,0.0,0.0,5

@@ -1,0 +1,25 @@
+* text=auto
+*.py text eol=lf
+*.md text eol=lf
+*.js text eol=lf
+*.cjs text eol=lf
+*.css text eol=lf
+*.html text eol=lf
+*.ipynb -text
+*.csv -text
+*.pt binary
+*.pth binary
+*.onnx binary
+*.keras binary
+*.h5 binary
+*.pkl binary
+web/TA_ResSE/best/** binary
+*.wasm binary
+*.gzdata binary
+*.woff2 binary
+*.png binary
+*.jpg binary
+*.mp4 binary
+*.pdf binary
+*.docx binary
+*.pptx binary

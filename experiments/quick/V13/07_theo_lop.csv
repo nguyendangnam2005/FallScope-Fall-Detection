@@ -1,0 +1,7 @@
+﻿model,label,precision,recall,f1,support
+Dual,No-Fall,0.5,1.0,0.6666666666666666,5
+Dual,Fall,0.0,0.0,0.0,5
+Dual_TSM,No-Fall,0.5,1.0,0.6666666666666666,5
+Dual_TSM,Fall,0.0,0.0,0.0,5
+Dual_TSM_Drop,No-Fall,0.6,0.6,0.6,5
+Dual_TSM_Drop,Fall,0.6,0.6,0.6,5

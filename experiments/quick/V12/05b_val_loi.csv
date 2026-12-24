@@ -1,0 +1,6 @@
+﻿clip_path,video_id,source,group_key,label,RGB_Delta_p,RGB_Delta_pred,RGB_Delta_error,Centered_Delta_p,Centered_Delta_pred,Centered_Delta_error,Centered_Delta_HN_p,Centered_Delta_HN_pred,Centered_Delta_HN_error,RGB_Delta_case,Centered_Delta_case,Centered_Delta_HN_case,RGB_Delta_to_Centered_Delta_change,Centered_Delta_to_Centered_Delta_HN_change,RGB_Delta_to_Centered_Delta_HN_change
+dataset_clips/val/fall/CAUCAFall_val_S8_FallForwardS8_clip1.mp4,S8_FallForwardS8,CAUCAFall,CAUCAFall/S8,1,0.48927832,0,1,0.49845147,0,1,0.49845162,0,1,FN,FN,FN,Cùng sai,Cùng sai,Cùng sai
+dataset_clips/val/fall/GMDCSA24_val_Subject3_Fall_15_clip1.mp4,Subject3_Fall_15,GMDCSA24,GMDCSA24/Subject3,1,0.49204358,0,1,0.49864605,0,1,0.49864614,0,1,FN,FN,FN,Cùng sai,Cùng sai,Cùng sai
+dataset_clips/val/fall/Le2i_val_Home02_video36_clip1.mp4,Home02_video36,Le2i,Le2i/Home02,1,0.48616067,0,1,0.49833038,0,1,0.4983305,0,1,FN,FN,FN,Cùng sai,Cùng sai,Cùng sai
+dataset_clips/val/fall/MCFD_val_chute19_cam8_clip1.mp4,chute19_cam8,MCFD,MCFD/chute19,1,0.49328324,0,1,0.49895608,0,1,0.4989561,0,1,FN,FN,FN,Cùng sai,Cùng sai,Cùng sai
+dataset_clips/val/fall/URFD_val_fall-22_cam0_clip1.mp4,fall-22_cam0,URFD,URFD/fall-22,1,0.49242184,0,1,0.4977208,0,1,0.49772087,0,1,FN,FN,FN,Cùng sai,Cùng sai,Cùng sai

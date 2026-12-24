@@ -1,0 +1,11 @@
+﻿clip_path,bg_path,split,label,source,video_id,start_frame,end_frame,fps,width,height,duration_sec,camera,group_id,n_frames
+dataset_clips/train/nofall/CAUCAFall_train_S1_FallForwardS1_clip2.mp4,dataset_clips/backgrounds/CAUCAFall_S1_FallForwardS1_bg.png,train,0,CAUCAFall,S1_FallForwardS1,5,69,20.0,720,480,3.25,,CAUCAFall/S1,65
+dataset_clips/train/fall/CAUCAFall_train_S1_FallBackwardsS1_clip1.mp4,dataset_clips/backgrounds/CAUCAFall_S1_FallBackwardsS1_bg.png,train,1,CAUCAFall,S1_FallBackwardsS1,16,80,20.0,720,480,3.25,,CAUCAFall/S1,65
+dataset_clips/train/nofall/GMDCSA24_train_Subject1_ADL_01_clip1.mp4,dataset_clips/backgrounds/GMDCSA24_Subject1_ADL_01_bg.png,train,0,GMDCSA24,Subject1_ADL_01,0,95,29.61,1280,720,3.24,,GMDCSA24/Subject1,96
+dataset_clips/train/fall/GMDCSA24_train_Subject1_Fall_01_clip1.mp4,dataset_clips/backgrounds/GMDCSA24_Subject1_Fall_01_bg.png,train,1,GMDCSA24,Subject1_Fall_01,96,191,29.57,1280,720,3.25,,GMDCSA24/Subject1,96
+dataset_clips/train/nofall/Le2i_train_Coffeeroom01_video10_clip2.mp4,dataset_clips/backgrounds/Le2i_Coffeeroom01_video10_bg.png,train,0,Le2i,Coffeeroom01_video10,0,80,25.0,320,240,3.24,,Le2i/Coffeeroom01,81
+dataset_clips/train/fall/Le2i_train_Coffeeroom01_video10_clip1.mp4,dataset_clips/backgrounds/Le2i_Coffeeroom01_video10_bg.png,train,1,Le2i,Coffeeroom01_video10,188,268,25.0,320,240,3.24,,Le2i/Coffeeroom01,81
+dataset_clips/train/nofall/MCFD_train_chute01_cam1_clip2.mp4,dataset_clips/backgrounds/MCFD_chute01_cam1_bg.png,train,0,MCFD,chute01_cam1,0,97,30.0,720,480,3.27,cam1,MCFD/chute01,98
+dataset_clips/train/fall/MCFD_train_chute01_cam1_clip1.mp4,dataset_clips/backgrounds/MCFD_chute01_cam1_bg.png,train,1,MCFD,chute01_cam1,1057,1154,30.0,720,480,3.27,cam1,MCFD/chute01,98
+dataset_clips/train/nofall/URFD_train_adl-01_cam0_clip1.mp4,dataset_clips/backgrounds/URFD_adl-01_cam0_bg.png,train,0,URFD,adl-01_cam0,26,123,30.0,320,240,3.27,cam0,URFD/adl-01,98
+dataset_clips/train/fall/URFD_train_fall-01_cam0_clip1.mp4,dataset_clips/backgrounds/URFD_fall-01_cam0_bg.png,train,1,URFD,fall-01_cam0,55,159,30.0,320,240,3.5,cam0,URFD/fall-01,105

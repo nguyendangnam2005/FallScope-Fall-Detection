@@ -1,0 +1,4 @@
+﻿pair,fixed,regressed,delta_accuracy_pp,delta_macro_f1_pp,delta_recall_pp,delta_FN,delta_FP,bootstrap_low_pp,bootstrap_high_pp,mcnemar_p_clip
+Trừ ảnh TB + Δ − RGB + Δ,0,0,0.0,0.0,0.0,0,0,0.0,0.0,1.0
+Trừ ảnh TB + Δ + HN − Trừ ảnh TB + Δ,0,0,0.0,0.0,0.0,0,0,0.0,0.0,1.0
+Trừ ảnh TB + Δ + HN − RGB + Δ,0,0,0.0,0.0,0.0,0,0,0.0,0.0,1.0

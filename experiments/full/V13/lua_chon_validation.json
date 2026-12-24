@@ -1,0 +1,20 @@
+{
+  "run_id": "052dde12abe2_e610c0b9d3",
+  "threshold": 0.5,
+  "secondary": {
+    "Dual": 0.56,
+    "Dual_TSM": 0.53,
+    "Dual_TSM_Drop": 0.47
+  },
+  "preferred": "Dual",
+  "epochs": {
+    "Dual": 19,
+    "Dual_TSM": 18,
+    "Dual_TSM_Drop": 19
+  },
+  "hashes": {
+    "Dual": "09bc554003dbe1ac8d778b0889d792f554d72158115d6fcdb8a45fd62937968f",
+    "Dual_TSM": "dd54555bf0ddac3e8e1a91ebe3a816425829391697b695406d1c613492157d18",
+    "Dual_TSM_Drop": "d4c6a5bc5c348106cdce984cb4a1bf3c636d7b7b11908286fb91ff34b2673d99"
+  }
+}

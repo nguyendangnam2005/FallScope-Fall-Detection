@@ -1,0 +1,113 @@
+{
+  "url": "https://fallscope-vn.pages.dev/",
+  "answers": [
+    {
+      "file": "01-te-nga.mp4",
+      "at": 1798091152524,
+      "id": "temporal",
+      "duration": 3.25,
+      "peak": {
+        "start": 0,
+        "end": 3.25,
+        "score": 0.9701111316680908
+      },
+      "ranges": [
+        {
+          "start": 0,
+          "end": 3.25,
+          "score": 0.9701111316680908
+        }
+      ],
+      "model": "Temporal ResNet V15",
+      "threshold": 0.5,
+      "detected": true,
+      "scoreLabel": "97,0%"
+    },
+    {
+      "file": "01-te-nga.mp4",
+      "at": 1798091158075,
+      "id": "n1",
+      "duration": 3.25,
+      "peak": {
+        "start": 0,
+        "end": 3.25,
+        "score": 0.8858640193939209
+      },
+      "ranges": [
+        {
+          "start": 0,
+          "end": 3.25,
+          "score": 0.8858640193939209
+        }
+      ],
+      "model": "ResNet N1 + TSA",
+      "threshold": 0.5,
+      "detected": true,
+      "scoreLabel": "88,6%"
+    },
+    {
+      "file": "01-te-nga.mp4",
+      "at": 1798091162400,
+      "id": "pm-laddernet",
+      "duration": 3.25,
+      "peak": {
+        "start": 0.625,
+        "end": 2.625,
+        "score": 0.9086216688156128
+      },
+      "ranges": [
+        {
+          "start": 0,
+          "end": 2,
+          "score": 0.798130989074707
+        },
+        {
+          "start": 0.625,
+          "end": 2.625,
+          "score": 0.9086216688156128
+        },
+        {
+          "start": 1.25,
+          "end": 3.25,
+          "score": 0.7844582796096802
+        }
+      ],
+      "model": "PM-LadderNet (RGB + Diff)",
+      "threshold": 0.5,
+      "detected": true,
+      "scoreLabel": "90,9%"
+    },
+    {
+      "file": "01-te-nga.mp4",
+      "at": 1798091167028,
+      "id": "best1",
+      "duration": 3.25,
+      "peak": {
+        "start": 1.25,
+        "end": 3.25,
+        "score": 0.9592370986938477
+      },
+      "ranges": [
+        {
+          "start": 0,
+          "end": 2,
+          "score": 0.9237610101699829
+        },
+        {
+          "start": 0.625,
+          "end": 2.625,
+          "score": 0.9471625089645386
+        },
+        {
+          "start": 1.25,
+          "end": 3.25,
+          "score": 0.9592370986938477
+        }
+      ],
+      "model": "6-layer TA-ResSE-(2+1)D",
+      "threshold": 0.5,
+      "detected": true,
+      "scoreLabel": "95,9%"
+    }
+  ]
+}

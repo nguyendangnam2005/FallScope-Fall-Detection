@@ -1,0 +1,19 @@
+﻿model,layer,shape,params
+RGB + Δ,stem,"(24, 80, 80)",1344
+RGB + Δ,stage1,"(32, 40, 40)",17088
+RGB + Δ,stage2,"(64, 20, 20)",131712
+RGB + Δ,stage3,"(128, 10, 10)",525568
+RGB + Δ,pool,"(128, 1, 1)",0
+RGB + Δ,head,512 → 2,1026
+Trừ ảnh TB + Δ,stem,"(24, 80, 80)",1344
+Trừ ảnh TB + Δ,stage1,"(32, 40, 40)",17088
+Trừ ảnh TB + Δ,stage2,"(64, 20, 20)",131712
+Trừ ảnh TB + Δ,stage3,"(128, 10, 10)",525568
+Trừ ảnh TB + Δ,pool,"(128, 1, 1)",0
+Trừ ảnh TB + Δ,head,512 → 2,1026
+Trừ ảnh TB + Δ + HN,stem,"(24, 80, 80)",1344
+Trừ ảnh TB + Δ + HN,stage1,"(32, 40, 40)",17088
+Trừ ảnh TB + Δ + HN,stage2,"(64, 20, 20)",131712
+Trừ ảnh TB + Δ + HN,stage3,"(128, 10, 10)",525568
+Trừ ảnh TB + Δ + HN,pool,"(128, 1, 1)",0
+Trừ ảnh TB + Δ + HN,head,512 → 2,1026

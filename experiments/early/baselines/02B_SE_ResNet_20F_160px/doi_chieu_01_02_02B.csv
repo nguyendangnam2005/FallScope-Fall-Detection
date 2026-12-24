@@ -1,0 +1,4 @@
+﻿run,model,best_epoch,test_macro_f1,test_accuracy,test_precision_fall,test_recall_fall,test_fp,test_fn,origin,threshold,hashes_match_previous
+01 · ResNet,01_ResNet_tu_xay_20F_160px_RGB_VideoClips,13,0.8658008658008658,0.8894009216589862,0.7727272727272727,0.85,15,9,previous,0.5,True
+02 · SE cũ,02_SE_ResNet_20F_160px_RGB_VideoClips,19,0.8115956010032799,0.8341013824884793,0.6463414634146342,0.8833333333333333,29,7,previous,0.5,True
+02B · SE mới,02B_SE_ResNet_20F_160px,27,0.8731477951455078,0.8940092165898618,0.7681159420289855,0.8833333333333333,16,7,current,0.5,True

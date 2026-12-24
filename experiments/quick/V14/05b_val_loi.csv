@@ -1,0 +1,6 @@
+﻿clip_path,video_id,source,group_key,label,Dual_p,Dual_pred,Dual_error,Dual_HN_p,Dual_HN_pred,Dual_HN_error,Dual_HN_Rank_p,Dual_HN_Rank_pred,Dual_HN_Rank_error,Dual_case,Dual_HN_case,Dual_HN_Rank_case,Dual_to_Dual_HN_change,Dual_HN_to_Dual_HN_Rank_change,Dual_to_Dual_HN_Rank_change
+dataset_clips/val/fall/CAUCAFall_val_S8_FallForwardS8_clip1.mp4,S8_FallForwardS8,CAUCAFall,CAUCAFall/S8,1,0.4349375,0,1,0.43554905,0,1,0.43294245,0,1,FN,FN,FN,Cùng sai,Cùng sai,Cùng sai
+dataset_clips/val/fall/GMDCSA24_val_Subject3_Fall_15_clip1.mp4,Subject3_Fall_15,GMDCSA24,GMDCSA24/Subject3,1,0.44832277,0,1,0.4484682,0,1,0.44733167,0,1,FN,FN,FN,Cùng sai,Cùng sai,Cùng sai
+dataset_clips/val/fall/Le2i_val_Home02_video36_clip1.mp4,Home02_video36,Le2i,Le2i/Home02,1,0.45835873,0,1,0.45842734,0,1,0.4577642,0,1,FN,FN,FN,Cùng sai,Cùng sai,Cùng sai
+dataset_clips/val/fall/MCFD_val_chute19_cam8_clip1.mp4,chute19_cam8,MCFD,MCFD/chute19,1,0.4559584,0,1,0.4557303,0,1,0.45626792,0,1,FN,FN,FN,Cùng sai,Cùng sai,Cùng sai
+dataset_clips/val/fall/URFD_val_fall-22_cam0_clip1.mp4,fall-22_cam0,URFD,URFD/fall-22,1,0.46077523,0,1,0.4605217,0,1,0.46007895,0,1,FN,FN,FN,Cùng sai,Cùng sai,Cùng sai

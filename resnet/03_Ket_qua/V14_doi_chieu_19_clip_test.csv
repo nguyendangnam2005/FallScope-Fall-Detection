@@ -1,0 +1,20 @@
+﻿Nguồn,Nhóm,Video,Nhãn thật,Điểm Fall V13,Điểm Fall HN,Điểm Fall HN + Rank,"Kết quả cả ba ở 0,50","Chế độ Precision (V13 ở 0,56)",Thay đổi khi tăng ngưỡng,Đường dẫn clip
+GMDCSA24,GMDCSA24/Subject4,Subject4_ADL_11,No-Fall,0.92788786,0.9285385,0.93306583,FP,FP,Vẫn báo nhầm,dataset_clips/test/nofall/GMDCSA24_test_Subject4_ADL_11_clip2.mp4
+GMDCSA24,GMDCSA24/Subject4,Subject4_ADL_03,No-Fall,0.91157407,0.9084556,0.9059898,FP,FP,Vẫn báo nhầm,dataset_clips/test/nofall/GMDCSA24_test_Subject4_ADL_03_clip2.mp4
+GMDCSA24,GMDCSA24/Subject4,Subject4_ADL_09,No-Fall,0.880232,0.88125765,0.8805405,FP,FP,Vẫn báo nhầm,dataset_clips/test/nofall/GMDCSA24_test_Subject4_ADL_09_clip2.mp4
+GMDCSA24,GMDCSA24/Subject4,Subject4_ADL_04,No-Fall,0.8590145,0.84878427,0.8511504,FP,FP,Vẫn báo nhầm,dataset_clips/test/nofall/GMDCSA24_test_Subject4_ADL_04_clip2.mp4
+GMDCSA24,GMDCSA24/Subject4,Subject4_ADL_13,No-Fall,0.8242498,0.82233185,0.823825,FP,FP,Vẫn báo nhầm,dataset_clips/test/nofall/GMDCSA24_test_Subject4_ADL_13_clip1.mp4
+GMDCSA24,GMDCSA24/Subject4,Subject4_ADL_10,No-Fall,0.7773844,0.79246426,0.7771307,FP,FP,Vẫn báo nhầm,dataset_clips/test/nofall/GMDCSA24_test_Subject4_ADL_10_clip2.mp4
+GMDCSA24,GMDCSA24/Subject4,Subject4_ADL_06,No-Fall,0.76162714,0.7256972,0.75082695,FP,FP,Vẫn báo nhầm,dataset_clips/test/nofall/GMDCSA24_test_Subject4_ADL_06_clip1.mp4
+URFD,URFD/adl-39,adl-39_cam0,No-Fall,0.7489954,0.7619816,0.7636601,FP,FP,Vẫn báo nhầm,dataset_clips/test/nofall/URFD_test_adl-39_cam0_clip2.mp4
+URFD,URFD/adl-40,adl-40_cam0,No-Fall,0.71839684,0.7326875,0.73791426,FP,FP,Vẫn báo nhầm,dataset_clips/test/nofall/URFD_test_adl-40_cam0_clip2.mp4
+GMDCSA24,GMDCSA24/Subject4,Subject4_ADL_04,No-Fall,0.7166154,0.7181993,0.7100758,FP,FP,Vẫn báo nhầm,dataset_clips/test/nofall/GMDCSA24_test_Subject4_ADL_04_clip1.mp4
+URFD,URFD/adl-37,adl-37_cam0,No-Fall,0.6963973,0.71273226,0.71408004,FP,FP,Vẫn báo nhầm,dataset_clips/test/nofall/URFD_test_adl-37_cam0_clip2.mp4
+URFD,URFD/adl-35,adl-35_cam0,No-Fall,0.6753365,0.6984837,0.69396573,FP,FP,Vẫn báo nhầm,dataset_clips/test/nofall/URFD_test_adl-35_cam0_clip1.mp4
+GMDCSA24,GMDCSA24/Subject4,Subject4_ADL_09,No-Fall,0.6239212,0.61669064,0.61461085,FP,FP,Vẫn báo nhầm,dataset_clips/test/nofall/GMDCSA24_test_Subject4_ADL_09_clip1.mp4
+GMDCSA24,GMDCSA24/Subject4,Subject4_ADL_16,No-Fall,0.58604914,0.5720057,0.5746037,FP,FP,Vẫn báo nhầm,dataset_clips/test/nofall/GMDCSA24_test_Subject4_ADL_16_clip2.mp4
+GMDCSA24,GMDCSA24/Subject4,Subject4_ADL_12,No-Fall,0.58369285,0.5875401,0.5832618,FP,FP,Vẫn báo nhầm,dataset_clips/test/nofall/GMDCSA24_test_Subject4_ADL_12_clip2.mp4
+CAUCAFall,CAUCAFall/S9,S9_FallSittingS9,Fall,0.5460877,0.53649503,0.53567535,TP,FN,Bỏ sót thêm,dataset_clips/test/fall/CAUCAFall_test_S9_FallSittingS9_clip1.mp4
+GMDCSA24,GMDCSA24/Subject4,Subject4_ADL_08,No-Fall,0.53751177,0.52188236,0.52368677,FP,TN,Giảm báo nhầm,dataset_clips/test/nofall/GMDCSA24_test_Subject4_ADL_08_clip2.mp4
+CAUCAFall,CAUCAFall/S10,S10_FallSittingS10,Fall,0.51656497,0.50901693,0.5039824,TP,FN,Bỏ sót thêm,dataset_clips/test/fall/CAUCAFall_test_S10_FallSittingS10_clip1.mp4
+MCFD,MCFD/chute21,chute21_cam5,Fall,0.36664644,0.34400254,0.33497006,FN,FN,Vẫn bỏ sót,dataset_clips/test/fall/MCFD_test_chute21_cam5_clip1.mp4

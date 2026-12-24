@@ -1,0 +1,43 @@
+﻿model,layer,shape,params
+Temporal V15,stem,"(20, 24, 80, 80)",1128
+Temporal V15,stage1,"(20, 32, 40, 40)",17088
+Temporal V15,stage2,"(20, 64, 20, 20)",131712
+Temporal V15,stage3,"(20, 128, 10, 10)",525568
+Temporal V15,pool,"(20, 128, 1, 1)",0
+Temporal V15,temporal_pool,"(1, 4, 128)",17024
+Temporal V15,head,512 → 2,1026
+Hai khối liên tiếp,stem,"(20, 24, 80, 80)",1128
+Hai khối liên tiếp,stage1,"(20, 32, 40, 40)",17088
+Hai khối liên tiếp,stage2,"(20, 64, 20, 20)",131712
+Hai khối liên tiếp,stage3,"(20, 128, 10, 10)",525568
+Hai khối liên tiếp,pool,"(20, 128, 1, 1)",0
+Hai khối liên tiếp,temporal_pool,"(1, 4, 128)",34048
+Hai khối liên tiếp,head,512 → 2,1026
+Hai khối giãn,stem,"(20, 24, 80, 80)",1128
+Hai khối giãn,stage1,"(20, 32, 40, 40)",17088
+Hai khối giãn,stage2,"(20, 64, 20, 20)",131712
+Hai khối giãn,stage3,"(20, 128, 10, 10)",525568
+Hai khối giãn,pool,"(20, 128, 1, 1)",0
+Hai khối giãn,temporal_pool,"(1, 4, 128)",34048
+Hai khối giãn,head,512 → 2,1026
+Ba khối giãn,stem,"(20, 24, 80, 80)",1128
+Ba khối giãn,stage1,"(20, 32, 40, 40)",17088
+Ba khối giãn,stage2,"(20, 64, 20, 20)",131712
+Ba khối giãn,stage3,"(20, 128, 10, 10)",525568
+Ba khối giãn,pool,"(20, 128, 1, 1)",0
+Ba khối giãn,temporal_pool,"(1, 4, 128)",51072
+Ba khối giãn,head,512 → 2,1026
+Đa tỉ lệ,stem,"(20, 24, 80, 80)",1128
+Đa tỉ lệ,stage1,"(20, 32, 40, 40)",17088
+Đa tỉ lệ,stage2,"(20, 64, 20, 20)",131712
+Đa tỉ lệ,stage3,"(20, 128, 10, 10)",525568
+Đa tỉ lệ,pool,"(20, 128, 1, 1)",0
+Đa tỉ lệ,temporal_pool,"(1, 4, 128)",34816
+Đa tỉ lệ,head,512 → 2,1026
+Đa tỉ lệ + SE,stem,"(20, 24, 80, 80)",1128
+Đa tỉ lệ + SE,stage1,"(20, 32, 40, 40)",17088
+Đa tỉ lệ + SE,stage2,"(20, 64, 20, 20)",131712
+Đa tỉ lệ + SE,stage3,"(20, 128, 10, 10)",525568
+Đa tỉ lệ + SE,pool,"(20, 128, 1, 1)",0
+Đa tỉ lệ + SE,temporal_pool,"(1, 4, 128)",38912
+Đa tỉ lệ + SE,head,512 → 2,1026

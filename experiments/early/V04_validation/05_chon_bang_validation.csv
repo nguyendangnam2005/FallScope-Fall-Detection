@@ -1,0 +1,3 @@
+﻿model,best_epoch,val_macro_f1,val_loss,val_recall_fall,train_val_min,checkpoint_mib,name,params,trainable,motion_stem,tsm_blocks,se_blocks,temporal_attention,attention_params,se_sites,se_mode,initialization,frame_dim,clip_dim,gmac_clip
+M1,11,0.8706042727214637,0.3530242145061493,0.782608695652174,4.995997791999999,10.738018989562988,ResNet chuyển động,2799826,2799826,1,3,0,0,0,—,—,Từ đầu,256,1024,4.786178048
+M2,13,0.8647919876733436,0.34460899233818054,0.7681159420289855,5.049153175616666,10.832876205444336,ResNet + SE (clip) + Temporal Attention,2823818,2823818,1,3,2,1,8224,"stage3.1.gate, stage4.1.gate",clip,Từ đầu,256,1024,4.786357568

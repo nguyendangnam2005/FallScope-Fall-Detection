@@ -1,0 +1,6 @@
+﻿pair,fixed,regressed,delta_accuracy_pp,delta_macro_f1_pp,delta_precision_pp,delta_recall_pp,delta_FN,delta_FP,bootstrap_low_pp,bootstrap_high_pp,mcnemar_p_clip
+Gọn 3 khối − Đối chứng 5 khối,3,3,0.0,16.16161616161616,50.0,60.0,-3,3,-11.883541295306,43.95604395604396,1.0
+Sâu 7 khối − Đối chứng 5 khối,3,4,-9.999999999999998,4.166666666666669,42.857142857142854,60.0,-3,4,-11.883541295306,16.483516483516485,1.0
+Tích chập giãn − Đối chứng 5 khối,0,0,0.0,0.0,0.0,0.0,0,0,0.0,0.0,1.0
+Residual thời gian − Đối chứng 5 khối,0,0,0.0,0.0,0.0,0.0,0,0,0.0,0.0,1.0
+Gộp có chú ý − Đối chứng 5 khối,0,0,0.0,0.0,0.0,0.0,0,0,0.0,0.0,1.0

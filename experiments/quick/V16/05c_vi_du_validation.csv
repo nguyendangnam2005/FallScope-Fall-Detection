@@ -1,0 +1,5 @@
+﻿clip_path,label,changes,spread,Temporal_p,Stack_p,Dilate2_p,Pyramid_p,Multi_p,MultiSE_p
+dataset_clips/val/nofall/URFD_val_adl-32_cam0_clip1.mp4,0,False,0.0019587576,0.47572237,0.47643495,0.47680545,0.47768113,0.47611877,0.47612134
+dataset_clips/val/nofall/MCFD_val_chute18_cam7_clip2.mp4,0,False,0.00166893,0.44038594,0.4415873,0.44171652,0.44194734,0.4402784,0.44028425
+dataset_clips/val/fall/CAUCAFall_val_S8_FallForwardS8_clip1.mp4,1,False,0.0015692413,0.43578312,0.4367509,0.43684193,0.43665457,0.43527314,0.4352727
+dataset_clips/val/fall/URFD_val_fall-22_cam0_clip1.mp4,1,False,0.0014849901,0.4617508,0.46262932,0.46281776,0.4632358,0.46187234,0.46187717

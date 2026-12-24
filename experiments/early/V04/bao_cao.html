@@ -1,0 +1,745 @@
+<!doctype html><html lang="vi"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Phân loại té ngã trong video ngắn</title>
+<style>
+    body{max-width:1100px;margin:28px auto;padding:0 22px;color:#18324a;background:white;
+         font:16px/1.6 'Segoe UI',Arial,sans-serif}
+    header{background:#102c46;color:white;padding:26px;border-left:8px solid #10ac98}
+    h1{margin:5px 0;line-height:1.24}h2{border-bottom:2px solid #119b88;padding-bottom:6px;margin-top:38px}
+    h3{color:#086859}table{border-collapse:collapse;width:100%;font-size:14px;white-space:nowrap}
+    th,td{text-align:right;padding:8px 10px;border-bottom:1px solid #d7e2eb}
+    th:first-child,td:first-child{text-align:left}th{background:#e5f5f2}
+    .scroll{overflow:auto}img{width:100%;height:auto}figure{margin:22px 0;break-inside:avoid}
+    figcaption{color:#51667c;font-size:14px;text-align:center}a{color:#087569}
+    @media print{body{font-size:11pt;margin:0}header{color:#102c46;background:white}
+    .scroll{overflow:visible}table{font-size:8pt}th,td{padding:4px}h2,h3{break-after:avoid}}
+    </style><body>
+<header>BÁO CÁO HỌC MÁY VÀ ỨNG DỤNG<h1>Phân loại té ngã trong video ngắn · V4 FULL</h1>1257 clip · 20 khung/clip · 160 × 160 px · 30 epoch · Seed 42</header>
+<h2>Kết quả test · 217 clip</h2>
+<p>Cả bốn mô hình được chọn checkpoint bằng validation. Ngưỡng 0.50. Các điểm trong bảng này là phần trăm. FN là số bỏ sót và FP là số báo nhầm.</p>
+<div class="scroll"><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Mô hình</th>
+      <th>Epoch</th>
+      <th>Đúng</th>
+      <th>Accuracy (%)</th>
+      <th>Macro-F1 (%)</th>
+      <th>Precision Fall (%)</th>
+      <th>Recall Fall (%)</th>
+      <th>FN</th>
+      <th>FP</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>M1</td>
+      <td>11</td>
+      <td>203</td>
+      <td>93.5500</td>
+      <td>92.3100</td>
+      <td>82.8600</td>
+      <td>96.6700</td>
+      <td>2</td>
+      <td>12</td>
+    </tr>
+    <tr>
+      <td>M2</td>
+      <td>13</td>
+      <td>200</td>
+      <td>92.1700</td>
+      <td>90.5400</td>
+      <td>82.0900</td>
+      <td>91.6700</td>
+      <td>5</td>
+      <td>12</td>
+    </tr>
+    <tr>
+      <td>M3</td>
+      <td>8</td>
+      <td>192</td>
+      <td>88.4800</td>
+      <td>85.6800</td>
+      <td>78.6900</td>
+      <td>80.0000</td>
+      <td>12</td>
+      <td>13</td>
+    </tr>
+    <tr>
+      <td>M4</td>
+      <td>13</td>
+      <td>191</td>
+      <td>88.0200</td>
+      <td>85.8500</td>
+      <td>73.6100</td>
+      <td>88.3300</td>
+      <td>7</td>
+      <td>19</td>
+    </tr>
+  </tbody>
+</table></div>
+<h2>1 · Bài toán</h2><p>Phân loại clip đã cắt thành No-Fall hoặc Fall. Mô hình được đánh giá trong lần chạy này gồm M1, M2, M3, M4.</p>
+<div class="scroll"><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Mã</th>
+      <th>Mô hình</th>
+      <th>Khởi tạo</th>
+      <th>Nhánh chuyển động</th>
+      <th>Số khối TSM</th>
+      <th>Số khối SE</th>
+      <th>Chú ý thời gian</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>M1</td>
+      <td>ResNet chuyển động</td>
+      <td>Từ đầu</td>
+      <td>1</td>
+      <td>3</td>
+      <td>0</td>
+      <td>0</td>
+    </tr>
+    <tr>
+      <td>M2</td>
+      <td>ResNet + SE (clip) + Temporal Attention</td>
+      <td>Từ đầu</td>
+      <td>1</td>
+      <td>3</td>
+      <td>2</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>M3</td>
+      <td>ResNet-18 từ đầu</td>
+      <td>Từ đầu</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+    </tr>
+    <tr>
+      <td>M4</td>
+      <td>ResNet-18 fine-tune</td>
+      <td>ImageNet-1K</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+    </tr>
+  </tbody>
+</table></div>
+<h2>2 · Dữ liệu và tiền xử lý</h2><p>Quy mô bộ gốc theo <a href="https://www.kaggle.com/datasets/sinhhlee/fall-detection-video-clips">Fall Detection Video Clips</a>. Giữ nguyên nhóm và nhãn trong manifest.</p>
+<div class="scroll"><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>label</th>
+      <th>split</th>
+      <th>No-Fall</th>
+      <th>Fall</th>
+      <th>Số clip</th>
+      <th>Fall (%)</th>
+      <th>Video gốc</th>
+      <th>Nhóm</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th></th>
+      <td>train</td>
+      <td>488</td>
+      <td>309</td>
+      <td>797</td>
+      <td>38.7700</td>
+      <td>403</td>
+      <td>76</td>
+    </tr>
+    <tr>
+      <th></th>
+      <td>val</td>
+      <td>174</td>
+      <td>69</td>
+      <td>243</td>
+      <td>28.4000</td>
+      <td>124</td>
+      <td>17</td>
+    </tr>
+    <tr>
+      <th></th>
+      <td>test</td>
+      <td>157</td>
+      <td>60</td>
+      <td>217</td>
+      <td>27.6500</td>
+      <td>122</td>
+      <td>19</td>
+    </tr>
+  </tbody>
+</table></div>
+<figure><img src="hinh/01_khao_sat_du_lieu.png" alt="Phân bố của toàn bộ manifest"><figcaption>Phân bố của toàn bộ manifest</figcaption></figure>
+<figure><img src="hinh/02_mau_train.png" alt="Khung RGB của hai clip train"><figcaption>Khung RGB của hai clip train</figcaption></figure>
+<p>Lấy đều 20 khung, giữ tỷ lệ ảnh, đệm viền rồi chuẩn hóa ImageNet. Chỉ train dùng lật ngang và thay đổi độ sáng đồng nhất theo clip. Các mô hình gộp đặc trưng thành 4 đoạn theo thời gian.</p>
+<h2>3 · M1 — ResNet tự xây cho video</h2><p>Hai nhánh học tư thế và chuyển động. Bốn stage 32, 64, 128, 256 kênh có hai khối residual mỗi stage. Dịch kênh theo thời gian ở stage 2, 3 và 4. Xác suất tắt nhánh RGB khi huấn luyện là 15%.</p>
+<figure><img src="hinh/02c_chuyen_dong.png" alt="Tín hiệu thay đổi của một clip train"><figcaption>Tín hiệu thay đổi của một clip train</figcaption></figure>
+<figure><img src="hinh/02b_so_do_kien_truc.png" alt="Gộp theo thời gian và vị trí của khối SE"><figcaption>Gộp theo thời gian và vị trí của khối SE</figcaption></figure>
+<figure><img src="hinh/03_M1_duong_hoc.png" alt="M1 · Các đường học"><figcaption>M1 · Các đường học</figcaption></figure>
+<h2>4 · M2 — Hai khối SE ở cuối stage 3 và 4</h2><p>M2 thêm 23,992 tham số. Hệ số SE nhân vào nhánh dư sau BN thứ hai, trước khi cộng đường tắt. Các lớp chung có cùng khởi tạo với M1.</p>
+<p>Chế độ clip kết hợp mức kích hoạt và độ thay đổi theo thời gian, hệ số ban đầu bằng 1.</p>
+<p>Nhánh Temporal Attention hiệu chỉnh đặc trưng của 4 đoạn sau GAP. Hệ số trộn 0.5. Bảng sau so sánh bật và tắt nhánh trên cùng checkpoint validation.</p>
+<div class="scroll"><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>attention</th>
+      <th>macro_f1_pct</th>
+      <th>recall_fall_pct</th>
+      <th>FN</th>
+      <th>FP</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Tắt lúc suy luận</td>
+      <td>86.4790</td>
+      <td>76.8120</td>
+      <td>16</td>
+      <td>10</td>
+    </tr>
+    <tr>
+      <td>Bật</td>
+      <td>86.4790</td>
+      <td>76.8120</td>
+      <td>16</td>
+      <td>10</td>
+    </tr>
+  </tbody>
+</table></div>
+<figure><img src="hinh/03c_chu_y_thoi_gian.png" alt="Trọng số từng khung trên validation"><figcaption>Trọng số từng khung trên validation</figcaption></figure>
+<div class="scroll"><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>source</th>
+      <th>clips</th>
+      <th>fall</th>
+      <th>M1_FN</th>
+      <th>M2_FN</th>
+      <th>M1_FP</th>
+      <th>M2_FP</th>
+      <th>fixed</th>
+      <th>regressed</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>CAUCAFall</td>
+      <td>10</td>
+      <td>5</td>
+      <td>0</td>
+      <td>0</td>
+      <td>1</td>
+      <td>1</td>
+      <td>0</td>
+      <td>0</td>
+    </tr>
+    <tr>
+      <td>GMDCSA24</td>
+      <td>67</td>
+      <td>21</td>
+      <td>3</td>
+      <td>3</td>
+      <td>5</td>
+      <td>4</td>
+      <td>1</td>
+      <td>0</td>
+    </tr>
+    <tr>
+      <td>Le2i</td>
+      <td>58</td>
+      <td>7</td>
+      <td>0</td>
+      <td>0</td>
+      <td>1</td>
+      <td>2</td>
+      <td>0</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>MCFD</td>
+      <td>96</td>
+      <td>32</td>
+      <td>12</td>
+      <td>13</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>URFD</td>
+      <td>12</td>
+      <td>4</td>
+      <td>0</td>
+      <td>0</td>
+      <td>3</td>
+      <td>3</td>
+      <td>0</td>
+      <td>0</td>
+    </tr>
+  </tbody>
+</table></div>
+<figure><img src="hinh/03_M2_duong_hoc.png" alt="M2 · Các đường học"><figcaption>M2 · Các đường học</figcaption></figure>
+<div class="scroll"><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>model</th>
+      <th>mode</th>
+      <th>macro_f1_pct</th>
+      <th>recall_fall_pct</th>
+      <th>FN</th>
+      <th>FP</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>M1 V4</td>
+      <td>none</td>
+      <td>87.0600</td>
+      <td>78.2600</td>
+      <td>15</td>
+      <td>10</td>
+    </tr>
+    <tr>
+      <td>M2 V4</td>
+      <td>SE + Attention</td>
+      <td>86.4800</td>
+      <td>76.8100</td>
+      <td>16</td>
+      <td>10</td>
+    </tr>
+    <tr>
+      <td>M2 V3</td>
+      <td>SE clip</td>
+      <td>85.8900</td>
+      <td>75.3600</td>
+      <td>17</td>
+      <td>10</td>
+    </tr>
+  </tbody>
+</table></div>
+<figure><img src="hinh/03b_he_so_se.png" alt="Hệ số theo kênh trên validation tại checkpoint đã chọn"><figcaption>Hệ số theo kênh trên validation tại checkpoint đã chọn</figcaption></figure>
+<h2>5 · Huấn luyện và đối chứng</h2>
+<p>Cả bốn mô hình huấn luyện lại từ epoch 1. M1, M2 và M3 khởi tạo ngẫu nhiên. M4 fine-tune từ ImageNet-1K.</p>
+<p>Các mô hình dùng AdamW, LR đầu 0.0002, lịch cosine, batch 8 và cross-entropy có trọng số lớp với label smoothing 0.05.</p>
+<figure><img src="hinh/03_M3_duong_hoc.png" alt="M3 · Các đường học"><figcaption>M3 · Các đường học</figcaption></figure>
+<figure><img src="hinh/03_M4_duong_hoc.png" alt="M4 · Các đường học"><figcaption>M4 · Các đường học</figcaption></figure>
+<h2>6 · So sánh</h2>
+<p>Chọn M4 bằng macro-F1 validation. Ngưỡng Fall 0.50. Các điểm phân loại trong bảng dưới dùng thang 0–1.</p>
+<div class="scroll"><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>model</th>
+      <th>best_epoch</th>
+      <th>val_macro_f1</th>
+      <th>params</th>
+      <th>gmac_clip</th>
+      <th>train_val_min</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>M1</td>
+      <td>11</td>
+      <td>0.8706</td>
+      <td>2799826</td>
+      <td>4.7862</td>
+      <td>4.6154</td>
+    </tr>
+    <tr>
+      <td>M2</td>
+      <td>13</td>
+      <td>0.8648</td>
+      <td>2823818</td>
+      <td>4.7864</td>
+      <td>4.7121</td>
+    </tr>
+    <tr>
+      <td>M3</td>
+      <td>8</td>
+      <td>0.8786</td>
+      <td>11180610</td>
+      <td>18.5057</td>
+      <td>6.1609</td>
+    </tr>
+    <tr>
+      <td>M4</td>
+      <td>13</td>
+      <td>0.9304</td>
+      <td>11180610</td>
+      <td>18.5057</td>
+      <td>6.1422</td>
+    </tr>
+  </tbody>
+</table></div>
+<div class="scroll"><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>model</th>
+      <th>accuracy</th>
+      <th>macro_f1</th>
+      <th>precision_fall</th>
+      <th>recall_fall</th>
+      <th>f1_fall</th>
+      <th>FN</th>
+      <th>FP</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>M1</td>
+      <td>0.9355</td>
+      <td>0.9231</td>
+      <td>0.8286</td>
+      <td>0.9667</td>
+      <td>0.8923</td>
+      <td>2</td>
+      <td>12</td>
+    </tr>
+    <tr>
+      <td>M2</td>
+      <td>0.9217</td>
+      <td>0.9054</td>
+      <td>0.8209</td>
+      <td>0.9167</td>
+      <td>0.8661</td>
+      <td>5</td>
+      <td>12</td>
+    </tr>
+    <tr>
+      <td>M3</td>
+      <td>0.8848</td>
+      <td>0.8568</td>
+      <td>0.7869</td>
+      <td>0.8000</td>
+      <td>0.7934</td>
+      <td>12</td>
+      <td>13</td>
+    </tr>
+    <tr>
+      <td>M4</td>
+      <td>0.8802</td>
+      <td>0.8585</td>
+      <td>0.7361</td>
+      <td>0.8833</td>
+      <td>0.8030</td>
+      <td>7</td>
+      <td>19</td>
+    </tr>
+  </tbody>
+</table></div>
+<h3>Đối chiếu với V3 · dbddefe95480</h3>
+<p>Delta bằng V4 trừ V3. FP và FN tính theo số clip, các điểm khác tính theo phần trăm. Các thay đổi được đề xuất sau khi xem test V1, V2 và V3, nên cần kiểm chứng độc lập.</p>
+<div class="scroll"><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>model</th>
+      <th>metric</th>
+      <th>reference</th>
+      <th>previous</th>
+      <th>V4</th>
+      <th>delta</th>
+      <th>delta_unit</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>M1</td>
+      <td>val_macro_f1</td>
+      <td>V3</td>
+      <td>87.0604</td>
+      <td>87.0604</td>
+      <td>0.0000</td>
+      <td>điểm %</td>
+    </tr>
+    <tr>
+      <td>M1</td>
+      <td>accuracy</td>
+      <td>V3</td>
+      <td>93.5484</td>
+      <td>93.5484</td>
+      <td>0.0000</td>
+      <td>điểm %</td>
+    </tr>
+    <tr>
+      <td>M1</td>
+      <td>macro_f1</td>
+      <td>V3</td>
+      <td>92.3128</td>
+      <td>92.3128</td>
+      <td>0.0000</td>
+      <td>điểm %</td>
+    </tr>
+    <tr>
+      <td>M1</td>
+      <td>precision_fall</td>
+      <td>V3</td>
+      <td>82.8571</td>
+      <td>82.8571</td>
+      <td>0.0000</td>
+      <td>điểm %</td>
+    </tr>
+    <tr>
+      <td>M1</td>
+      <td>recall_fall</td>
+      <td>V3</td>
+      <td>96.6667</td>
+      <td>96.6667</td>
+      <td>0.0000</td>
+      <td>điểm %</td>
+    </tr>
+    <tr>
+      <td>M1</td>
+      <td>FP</td>
+      <td>V3</td>
+      <td>12.0000</td>
+      <td>12.0000</td>
+      <td>0.0000</td>
+      <td>clip</td>
+    </tr>
+    <tr>
+      <td>M1</td>
+      <td>FN</td>
+      <td>V3</td>
+      <td>2.0000</td>
+      <td>2.0000</td>
+      <td>0.0000</td>
+      <td>clip</td>
+    </tr>
+    <tr>
+      <td>M2</td>
+      <td>val_macro_f1</td>
+      <td>V3</td>
+      <td>85.8918</td>
+      <td>86.4792</td>
+      <td>0.5874</td>
+      <td>điểm %</td>
+    </tr>
+    <tr>
+      <td>M2</td>
+      <td>accuracy</td>
+      <td>V3</td>
+      <td>90.3226</td>
+      <td>92.1659</td>
+      <td>1.8433</td>
+      <td>điểm %</td>
+    </tr>
+    <tr>
+      <td>M2</td>
+      <td>macro_f1</td>
+      <td>V3</td>
+      <td>88.6169</td>
+      <td>90.5384</td>
+      <td>1.9215</td>
+      <td>điểm %</td>
+    </tr>
+    <tr>
+      <td>M2</td>
+      <td>precision_fall</td>
+      <td>V3</td>
+      <td>76.7123</td>
+      <td>82.0896</td>
+      <td>5.3772</td>
+      <td>điểm %</td>
+    </tr>
+    <tr>
+      <td>M2</td>
+      <td>recall_fall</td>
+      <td>V3</td>
+      <td>93.3333</td>
+      <td>91.6667</td>
+      <td>-1.6667</td>
+      <td>điểm %</td>
+    </tr>
+    <tr>
+      <td>M2</td>
+      <td>FP</td>
+      <td>V3</td>
+      <td>17.0000</td>
+      <td>12.0000</td>
+      <td>-5.0000</td>
+      <td>clip</td>
+    </tr>
+    <tr>
+      <td>M2</td>
+      <td>FN</td>
+      <td>V3</td>
+      <td>4.0000</td>
+      <td>5.0000</td>
+      <td>1.0000</td>
+      <td>clip</td>
+    </tr>
+  </tbody>
+</table></div>
+<figure><img src="hinh/04_diem_va_loi.png" alt="Điểm và số lỗi trên cùng tập test"><figcaption>Điểm và số lỗi trên cùng tập test</figcaption></figure>
+<figure><img src="hinh/05_ma_tran_nham_lan.png" alt="Số lượng và tỷ lệ theo từng nhãn thật"><figcaption>Số lượng và tỷ lệ theo từng nhãn thật</figcaption></figure>
+<figure><img src="hinh/06_roc_pr.png" alt="ROC và Precision–Recall"><figcaption>ROC và Precision–Recall</figcaption></figure>
+<p>Đối chứng theo cặp. Đơn vị chênh lệch là điểm phần trăm. McNemar theo clip chỉ mang tính tham khảo do các clip trong nhóm có thể phụ thuộc.</p>
+<div class="scroll"><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>pair</th>
+      <th>fixed</th>
+      <th>regressed</th>
+      <th>delta_macro_f1_pp</th>
+      <th>delta_FN</th>
+      <th>delta_FP</th>
+      <th>mcnemar_p_clip</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>M2 − M1</td>
+      <td>3</td>
+      <td>6</td>
+      <td>-1.7744</td>
+      <td>3</td>
+      <td>0</td>
+      <td>0.5078</td>
+    </tr>
+    <tr>
+      <td>M4 − M3</td>
+      <td>10</td>
+      <td>11</td>
+      <td>0.1711</td>
+      <td>-5</td>
+      <td>6</td>
+      <td>1.0000</td>
+    </tr>
+  </tbody>
+</table></div>
+<h3>ResNet tự xây so với hai bản ResNet-18</h3>
+<p>Lấy M1 hoặc M2 trừ M3 hoặc M4. Các điểm chênh lệch tính bằng điểm phần trăm. Với FN và FP, số âm nghĩa là mô hình tự xây giảm số clip sai. Đây là so sánh giữa các thiết kế hoàn chỉnh.</p>
+<div class="scroll"><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Cặp</th>
+      <th>Δ Accuracy</th>
+      <th>Δ Macro-F1</th>
+      <th>Δ Precision Fall</th>
+      <th>Δ Recall Fall</th>
+      <th>Δ FN</th>
+      <th>Δ FP</th>
+      <th>Giảm tham số (%)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>M1 − M3</td>
+      <td>5.0700</td>
+      <td>6.6400</td>
+      <td>4.1700</td>
+      <td>16.6700</td>
+      <td>-10</td>
+      <td>-1</td>
+      <td>74.9600</td>
+    </tr>
+    <tr>
+      <td>M1 − M4</td>
+      <td>5.5300</td>
+      <td>6.4700</td>
+      <td>9.2500</td>
+      <td>8.3300</td>
+      <td>-5</td>
+      <td>-7</td>
+      <td>74.9600</td>
+    </tr>
+    <tr>
+      <td>M2 − M3</td>
+      <td>3.6900</td>
+      <td>4.8600</td>
+      <td>3.4000</td>
+      <td>11.6700</td>
+      <td>-7</td>
+      <td>-1</td>
+      <td>74.7400</td>
+    </tr>
+    <tr>
+      <td>M2 − M4</td>
+      <td>4.1500</td>
+      <td>4.6900</td>
+      <td>8.4800</td>
+      <td>3.3300</td>
+      <td>-2</td>
+      <td>-7</td>
+      <td>74.7400</td>
+    </tr>
+  </tbody>
+</table></div>
+<figure><img src="hinh/06b_tu_xay_vs_resnet18.png" alt="Chênh lệch điểm và số lỗi trên cùng tập test"><figcaption>Chênh lệch điểm và số lỗi trên cùng tập test</figcaption></figure>
+<figure><img src="hinh/07_ket_qua_theo_nguon.png" alt="Macro-F1 và recall Fall theo nguồn"><figcaption>Macro-F1 và recall Fall theo nguồn</figcaption></figure>
+<figure><img src="hinh/08_vi_du_phan_loai.png" alt="Ví dụ các quyết định của mô hình được chọn"><figcaption>Ví dụ các quyết định của mô hình được chọn</figcaption></figure>
+<figure><img src="hinh/09_grad_cam.png" alt="Grad-CAM cho lớp dự đoán tại stage cuối"><figcaption>Grad-CAM cho lớp dự đoán tại stage cuối</figcaption></figure>
+<h2>7 · Demo</h2>
+<figure><img src="hinh/10_demo_clip.png" alt="Clip minh họa"><figcaption>Clip minh họa</figcaption></figure>
+<div class="scroll"><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>model</th>
+      <th>no_fall</th>
+      <th>fall</th>
+      <th>decision</th>
+      <th>median_ms</th>
+      <th>device</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>M1</td>
+      <td>0.0040</td>
+      <td>0.9960</td>
+      <td>Fall</td>
+      <td>4.6411</td>
+      <td>Tesla T4</td>
+    </tr>
+    <tr>
+      <td>M2</td>
+      <td>0.0129</td>
+      <td>0.9871</td>
+      <td>Fall</td>
+      <td>4.9885</td>
+      <td>Tesla T4</td>
+    </tr>
+    <tr>
+      <td>M3</td>
+      <td>0.0571</td>
+      <td>0.9429</td>
+      <td>Fall</td>
+      <td>6.0786</td>
+      <td>Tesla T4</td>
+    </tr>
+    <tr>
+      <td>M4</td>
+      <td>0.0077</td>
+      <td>0.9923</td>
+      <td>Fall</td>
+      <td>4.9870</td>
+      <td>Tesla T4</td>
+    </tr>
+  </tbody>
+</table></div>
+<figure><img src="hinh/11_demo_va_chi_phi.png" alt="Truyền thuận batch một clip, không tính giải mã"><figcaption>Truyền thuận batch một clip, không tính giải mã</figcaption></figure>
+<h2>8 · Kết luận và giới hạn</h2>
+<p>Thiết kế. Có 797 clip train, 243 clip validation và 217 clip test từ 5 nguồn. Mỗi mô hình huấn luyện 30 epoch với seed 42. Ngưỡng quyết định là 0.50.</p>
+<p>Lựa chọn bằng validation. M4 (ResNet-18 fine-tune) ở epoch 13 có macro-F1 validation 93.04%. Trên test, mô hình dự đoán đúng 191/217 clip, accuracy 88.02%, macro-F1 85.85%, precision Fall 73.61% và recall Fall 88.33%. Có 7 lần bỏ sót và 19 lần báo nhầm.</p>
+<p>M2 V4 so với M1 V4 trên validation có chênh lệch macro-F1 -0.58 điểm phần trăm, số bỏ sót +1, số báo nhầm +0.</p>
+<p>M2 V4 so với M2 V3 trên validation có chênh lệch macro-F1 +0.59 điểm phần trăm, số bỏ sót -1, số báo nhầm +0.</p>
+<p>ResNet + SE (clip) + Temporal Attention (M2 − M1). Macro-F1 thay đổi -1.77 điểm phần trăm, recall Fall thay đổi -5.00 điểm phần trăm. Mô hình sau sửa đúng 3 clip và làm sai thêm 6 clip. Chênh lệch FN là +3, FP là +0. Khoảng bootstrap theo nhóm của chênh lệch macro-F1 đi từ -3.32 đến -0.20 điểm phần trăm.</p>
+<p>Khởi tạo ImageNet (M4 − M3). Macro-F1 thay đổi +0.17 điểm phần trăm, recall Fall thay đổi +8.33 điểm phần trăm. Mô hình sau sửa đúng 10 clip và làm sai thêm 11 clip. Chênh lệch FN là -5, FP là +6. Khoảng bootstrap theo nhóm của chênh lệch macro-F1 đi từ -3.20 đến +3.65 điểm phần trăm.</p>
+<p>M1 so với hai bản ResNet-18. So với M3, chênh lệch macro-F1 là +6.64 điểm phần trăm, số lần bỏ sót -10 và số báo nhầm -1. So với M4, chênh lệch macro-F1 là +6.47 điểm phần trăm, số lần bỏ sót -5 và số báo nhầm -7.</p>
+<p>M2 so với hai bản ResNet-18. So với M3, chênh lệch macro-F1 là +4.86 điểm phần trăm, số lần bỏ sót -7 và số báo nhầm -1. So với M4, chênh lệch macro-F1 là +4.69 điểm phần trăm, số lần bỏ sót -2 và số báo nhầm -7.</p>
+<p>Các cặp tự xây với ResNet-18 so sánh toàn bộ kiến trúc. Chưa thể tách riêng mức đóng góp của nhánh chuyển động hoặc TSM.</p>
+<p>Phân tích lỗi. Với M4, mức recall Fall thấp nhất là 76.47% ở GMDCSA24 (13/17 Fall). Có 6 clip bị tất cả mô hình đang xét phân loại sai.</p>
+<p>Chi phí. M2 thêm 23,992 tham số so với M1. Trên Tesla T4, M1 có trung vị thời gian truyền thuận thấp nhất trong phép đo một clip, đạt 4.64 ms. Phép đo không gồm giải mã.</p>
+<p>M1 so với V3. Macro-F1 validation thay đổi +0.00 điểm phần trăm. Trên test, macro-F1 thay đổi +0.00 điểm phần trăm, recall Fall +0.00 điểm phần trăm, số báo nhầm +0, số bỏ sót +0.</p>
+<p>M2 so với V3. Macro-F1 validation thay đổi +0.59 điểm phần trăm. Trên test, macro-F1 thay đổi +1.92 điểm phần trăm, recall Fall -1.67 điểm phần trăm, số báo nhầm -5, số bỏ sót +1.</p>
+<p>Giới hạn. Đã xem test ở V1, V2 và V3 trước khi đề xuất V4. Kết quả trên cùng các clip chỉ mang tính tham khảo, cần kiểm tra thêm trên video độc lập.</p>
+<p>Kết quả giới hạn ở một seed và các clip đã cắt. Cần kiểm chứng thêm trên nguồn độc lập và video dài trước khi đánh giá cảnh báo liên tục.</p></body></html>

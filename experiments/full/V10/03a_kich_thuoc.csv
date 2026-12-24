@@ -1,0 +1,19 @@
+﻿model,layer,shape,params
+ResNet gọn RGB,stem,"(24, 80, 80)",1344
+ResNet gọn RGB,stage1,"(32, 40, 40)",17088
+ResNet gọn RGB,stage2,"(64, 20, 20)",131712
+ResNet gọn RGB,stage3,"(128, 10, 10)",525568
+ResNet gọn RGB,pool,"(128, 1, 1)",0
+ResNet gọn RGB,head,512 → 2,1026
+ResNet gọn RGB + Δ,stem,"(24, 80, 80)",1344
+ResNet gọn RGB + Δ,stage1,"(32, 40, 40)",17088
+ResNet gọn RGB + Δ,stage2,"(64, 20, 20)",131712
+ResNet gọn RGB + Δ,stage3,"(128, 10, 10)",525568
+ResNet gọn RGB + Δ,pool,"(128, 1, 1)",0
+ResNet gọn RGB + Δ,head,512 → 2,1026
+ResNet gọn RGB + Δ + SE,stem,"(24, 80, 80)",1344
+ResNet gọn RGB + Δ + SE,stage1,"(32, 40, 40)",17640
+ResNet gọn RGB + Δ + SE,stage2,"(64, 20, 20)",133904
+ResNet gọn RGB + Δ + SE,stage3,"(128, 10, 10)",529936
+ResNet gọn RGB + Δ + SE,pool,"(128, 1, 1)",0
+ResNet gọn RGB + Δ + SE,head,512 → 2,1026

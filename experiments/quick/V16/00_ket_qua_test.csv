@@ -1,0 +1,7 @@
+﻿model,name,best_epoch,n,correct,TN,FP,FN,TP,test_accuracy_pct,test_macro_f1_pct,test_precision_fall_pct,test_recall_fall_pct,test_f1_fall_pct,test_roc_auc_pct
+Temporal,Temporal V15,3,10,5,5,0,5,0,50.0,33.33333333333333,0.0,0.0,0.0,64.0
+Stack,Hai khối liên tiếp,3,10,5,5,0,5,0,50.0,33.33333333333333,0.0,0.0,0.0,64.0
+Dilate2,Hai khối giãn,3,10,5,5,0,5,0,50.0,33.33333333333333,0.0,0.0,0.0,64.0
+Pyramid,Ba khối giãn,3,10,5,5,0,5,0,50.0,33.33333333333333,0.0,0.0,0.0,64.0
+Multi,Đa tỉ lệ,3,10,5,5,0,5,0,50.0,33.33333333333333,0.0,0.0,0.0,64.0
+MultiSE,Đa tỉ lệ + SE,3,10,5,5,0,5,0,50.0,33.33333333333333,0.0,0.0,0.0,64.0

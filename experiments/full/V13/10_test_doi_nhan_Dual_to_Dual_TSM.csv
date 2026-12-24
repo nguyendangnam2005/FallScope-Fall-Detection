@@ -1,0 +1,5 @@
+﻿clip_path,source,video_id,group_key,duration_sec,label,Dual_p,Dual_pred,Dual_error,Dual_TSM_p,Dual_TSM_pred,Dual_TSM_error,Dual_TSM_Drop_p,Dual_TSM_Drop_pred,Dual_TSM_Drop_error,n_errors,Dual_case,Dual_TSM_case,Dual_TSM_Drop_case,Dual_to_Dual_TSM_change,Dual_TSM_to_Dual_TSM_Drop_change,Dual_to_Dual_TSM_Drop_change
+dataset_clips/test/fall/GMDCSA24_test_Subject4_Fall_17_clip1.mp4,GMDCSA24,Subject4_Fall_17,GMDCSA24/Subject4,3.25,1,0.6041362,1,0,0.42678067,0,1,0.78927433,1,0,1,TP,FN,TP,Sai mới,Sửa được,Cùng đúng
+dataset_clips/test/fall/MCFD_test_chute22_cam1_clip1.mp4,MCFD,chute22_cam1,MCFD/chute22,3.27,1,0.6081578,1,0,0.45509267,0,1,0.43420637,0,1,2,TP,FN,FN,Sai mới,Cùng sai,Sai mới
+dataset_clips/test/nofall/GMDCSA24_test_Subject4_ADL_11_clip1.mp4,GMDCSA24,Subject4_ADL_11,GMDCSA24/Subject4,3.25,0,0.40492558,0,0,0.60092044,1,1,0.4428699,0,0,1,TN,FP,TN,Sai mới,Sửa được,Cùng đúng
+dataset_clips/test/nofall/URFD_test_adl-35_cam0_clip1.mp4,URFD,adl-35_cam0,URFD/adl-35,3.27,0,0.6753365,1,1,0.21700549,0,0,0.5860195,1,1,2,FP,TN,FP,Sửa được,Sai mới,Cùng sai

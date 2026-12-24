@@ -1,0 +1,43 @@
+﻿model,layer,shape,params
+Đối chứng 5 khối,stem,"(20, 24, 80, 80)",1128
+Đối chứng 5 khối,stage1,"(20, 32, 40, 40)",17088
+Đối chứng 5 khối,stage2,"(20, 64, 20, 20)",131712
+Đối chứng 5 khối,stage3,"(20, 128, 10, 10)",525568
+Đối chứng 5 khối,pool,"(20, 128, 1, 1)",0
+Đối chứng 5 khối,temporal_pool,"(1, 4, 128)",0
+Đối chứng 5 khối,head,512 → 2,1026
+Gọn 3 khối,stem,"(20, 24, 80, 80)",1128
+Gọn 3 khối,stage1,"(20, 32, 40, 40)",17088
+Gọn 3 khối,stage2,"(20, 64, 20, 20)",57728
+Gọn 3 khối,stage3,"(20, 128, 10, 10)",230144
+Gọn 3 khối,pool,"(20, 128, 1, 1)",0
+Gọn 3 khối,temporal_pool,"(1, 4, 128)",0
+Gọn 3 khối,head,512 → 2,1026
+Sâu 7 khối,stem,"(20, 24, 80, 80)",1128
+Sâu 7 khối,stage1,"(20, 32, 40, 40)",35648
+Sâu 7 khối,stage2,"(20, 64, 20, 20)",205696
+Sâu 7 khối,stage3,"(20, 128, 10, 10)",525568
+Sâu 7 khối,pool,"(20, 128, 1, 1)",0
+Sâu 7 khối,temporal_pool,"(1, 4, 128)",0
+Sâu 7 khối,head,512 → 2,1026
+Tích chập giãn,stem,"(20, 24, 80, 80)",1128
+Tích chập giãn,stage1,"(20, 32, 40, 40)",17088
+Tích chập giãn,stage2,"(20, 64, 20, 20)",131712
+Tích chập giãn,stage3,"(20, 128, 10, 10)",525568
+Tích chập giãn,pool,"(20, 128, 1, 1)",0
+Tích chập giãn,temporal_pool,"(1, 4, 128)",0
+Tích chập giãn,head,512 → 2,1026
+Residual thời gian,stem,"(20, 24, 80, 80)",1128
+Residual thời gian,stage1,"(20, 32, 40, 40)",17088
+Residual thời gian,stage2,"(20, 64, 20, 20)",131712
+Residual thời gian,stage3,"(20, 128, 10, 10)",525568
+Residual thời gian,pool,"(20, 128, 1, 1)",0
+Residual thời gian,temporal_pool,"(1, 4, 128)",17024
+Residual thời gian,head,512 → 2,1026
+Gộp có chú ý,stem,"(20, 24, 80, 80)",1128
+Gộp có chú ý,stage1,"(20, 32, 40, 40)",17088
+Gộp có chú ý,stage2,"(20, 64, 20, 20)",131712
+Gộp có chú ý,stage3,"(20, 128, 10, 10)",525568
+Gộp có chú ý,pool,"(20, 128, 1, 1)",0
+Gộp có chú ý,temporal_pool,"(1, 4, 128)",128
+Gộp có chú ý,head,512 → 2,1026

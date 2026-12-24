@@ -1,0 +1,5 @@
+﻿clip_path,label,changes,spread,Dual_p,Shallow_p,Deep_p,Dilated_p,Temporal_p,AttnPool_p
+dataset_clips/val/nofall/GMDCSA24_val_Subject3_ADL_06_clip2.mp4,0,True,0.7541783,0.22601396,0.6547292,0.82467383,0.27649513,0.15278916,0.070495576
+dataset_clips/val/fall/MCFD_val_chute17_cam5_clip1.mp4,1,True,0.74239933,0.9352874,0.23292027,0.65678215,0.9753196,0.9257015,0.96498734
+dataset_clips/val/nofall/URFD_val_adl-32_cam0_clip1.mp4,0,True,0.7310552,0.7364006,0.648021,0.16947459,0.9005298,0.7694702,0.8716935
+dataset_clips/val/fall/GMDCSA24_val_Subject3_Fall_11_clip1.mp4,1,True,0.6769959,0.8882751,0.5476833,0.31487948,0.99187535,0.87888706,0.5990161

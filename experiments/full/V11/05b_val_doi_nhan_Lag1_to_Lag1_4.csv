@@ -1,0 +1,14 @@
+﻿clip_path,video_id,source,group_key,label,RGB_p,RGB_pred,RGB_error,Lag1_p,Lag1_pred,Lag1_error,Lag1_4_p,Lag1_4_pred,Lag1_4_error,RGB_case,Lag1_case,Lag1_4_case,RGB_to_Lag1_change,Lag1_to_Lag1_4_change,RGB_to_Lag1_4_change
+dataset_clips/val/fall/CAUCAFall_val_S8_FallRightS8_clip1.mp4,S8_FallRightS8,CAUCAFall,CAUCAFall/S8,1,0.4690338,0,1,0.64735246,1,0,0.4052722,0,1,FN,TP,FN,Sửa được,Sai mới,Cùng sai
+dataset_clips/val/fall/GMDCSA24_val_Subject3_Fall_07_clip1.mp4,Subject3_Fall_07,GMDCSA24,GMDCSA24/Subject3,1,0.43422136,0,1,0.41828102,0,1,0.52171487,1,0,FN,FN,TP,Cùng sai,Sửa được,Sửa được
+dataset_clips/val/fall/MCFD_val_chute19_cam7_clip1.mp4,chute19_cam7,MCFD,MCFD/chute19,1,0.08055615,0,1,0.08508003,0,1,0.57170683,1,0,FN,FN,TP,Cùng sai,Sửa được,Sửa được
+dataset_clips/val/nofall/CAUCAFall_val_S8_PickupobjectS8_clip1.mp4,S8_PickupobjectS8,CAUCAFall,CAUCAFall/S8,0,0.43854475,0,0,0.29209024,0,0,0.5241511,1,1,TN,TN,FP,Cùng đúng,Sai mới,Sai mới
+dataset_clips/val/nofall/GMDCSA24_val_Subject3_ADL_05_clip1.mp4,Subject3_ADL_05,GMDCSA24,GMDCSA24/Subject3,0,0.8283495,1,1,0.3069294,0,0,0.58563447,1,1,FP,TN,FP,Sửa được,Sai mới,Cùng sai
+dataset_clips/val/nofall/GMDCSA24_val_Subject3_ADL_09_clip1.mp4,Subject3_ADL_09,GMDCSA24,GMDCSA24/Subject3,0,0.8857056,1,1,0.49090675,0,0,0.6490227,1,1,FP,TN,FP,Sửa được,Sai mới,Cùng sai
+dataset_clips/val/nofall/GMDCSA24_val_Subject3_ADL_10_clip1.mp4,Subject3_ADL_10,GMDCSA24,GMDCSA24/Subject3,0,0.63476974,1,1,0.57451415,1,1,0.26926258,0,0,FP,FP,TN,Cùng sai,Sửa được,Sửa được
+dataset_clips/val/nofall/GMDCSA24_val_Subject3_ADL_11_clip1.mp4,Subject3_ADL_11,GMDCSA24,GMDCSA24/Subject3,0,0.6039318,1,1,0.23102818,0,0,0.8160768,1,1,FP,TN,FP,Sửa được,Sai mới,Cùng sai
+dataset_clips/val/nofall/GMDCSA24_val_Subject3_ADL_16_clip1.mp4,Subject3_ADL_16,GMDCSA24,GMDCSA24/Subject3,0,0.122812234,0,0,0.48688045,0,0,0.5068355,1,1,TN,TN,FP,Cùng đúng,Sai mới,Sai mới
+dataset_clips/val/nofall/GMDCSA24_val_Subject3_ADL_21_clip1.mp4,Subject3_ADL_21,GMDCSA24,GMDCSA24/Subject3,0,0.333137,0,0,0.68098474,1,1,0.38716885,0,0,TN,FP,TN,Sai mới,Sửa được,Cùng đúng
+dataset_clips/val/nofall/MCFD_val_chute20_cam2_clip3.mp4,chute20_cam2,MCFD,MCFD/chute20,0,0.14572217,0,0,0.15718535,0,0,0.939276,1,1,TN,TN,FP,Cùng đúng,Sai mới,Sai mới
+dataset_clips/val/nofall/MCFD_val_chute20_cam3_clip3.mp4,chute20_cam3,MCFD,MCFD/chute20,0,0.017593754,0,0,0.062302507,0,0,0.64226425,1,1,TN,TN,FP,Cùng đúng,Sai mới,Sai mới
+dataset_clips/val/nofall/MCFD_val_chute20_cam8_clip3.mp4,chute20_cam8,MCFD,MCFD/chute20,0,0.24095315,0,0,0.72990495,1,1,0.33529645,0,0,TN,FP,TN,Sai mới,Sửa được,Cùng đúng

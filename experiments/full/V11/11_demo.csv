@@ -1,0 +1,4 @@
+﻿model,p_fall,predicted
+ResNet RGB,0.7234804034233093,Fall
+ResNet Δ1,0.7975568175315857,Fall
+ResNet Δ1 + Δ4,0.9093450307846069,Fall

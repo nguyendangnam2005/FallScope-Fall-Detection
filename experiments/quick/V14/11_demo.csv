@@ -1,0 +1,4 @@
+﻿model,p_fall,predicted,precision_label,precision_selected
+Hai nhánh V13,0.4349375367164612,No-Fall,No-Fall,False
+Hai nhánh + HN,0.4355490505695343,No-Fall,No-Fall,True
+Hai nhánh + HN + Rank,0.4329424500465393,No-Fall,No-Fall,False

@@ -1,0 +1,3 @@
+﻿clip_path,bg_path,split,label,source,video_id,start_frame,end_frame,fps,width,height,duration_sec,camera,group_id,n_frames,p_fall,pred,outcome,confidence
+dataset_clips/train/fall/GMDCSA24_train_Subject2_Fall_14_clip1.mp4,dataset_clips/backgrounds/GMDCSA24_Subject2_Fall_14_bg.png,train,1,GMDCSA24,Subject2_Fall_14,86,134,15.0,640,480,3.27,,GMDCSA24/Subject2,49,0.4136623442173004,0,FN,0.5863376557826996
+dataset_clips/train/fall/GMDCSA24_train_Subject2_Fall_03_clip1.mp4,dataset_clips/backgrounds/GMDCSA24_Subject2_Fall_03_bg.png,train,1,GMDCSA24,Subject2_Fall_03,61,157,29.82,1280,720,3.25,,GMDCSA24/Subject2,97,0.454016774892807,0,FN,0.545983225107193

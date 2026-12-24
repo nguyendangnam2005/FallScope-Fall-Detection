@@ -1,0 +1,7 @@
+﻿model,label,precision,recall,f1,support
+Dual,No-Fall,0.5,1.0,0.6666666666666666,5
+Dual,Fall,0.0,0.0,0.0,5
+Dual_HN,No-Fall,0.5,1.0,0.6666666666666666,5
+Dual_HN,Fall,0.0,0.0,0.0,5
+Dual_HN_Rank,No-Fall,0.5,1.0,0.6666666666666666,5
+Dual_HN_Rank,Fall,0.0,0.0,0.0,5

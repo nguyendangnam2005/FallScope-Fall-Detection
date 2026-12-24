@@ -1,0 +1,4 @@
+﻿model,p_fall,predicted
+Hai nhánh,0.807612419128418,Fall
+Hai nhánh + TSM,0.87103670835495,Fall
+Hai nhánh + TSM + tắt RGB,0.6107727289199829,Fall

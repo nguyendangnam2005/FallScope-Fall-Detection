@@ -1,0 +1,74 @@
+{
+  "model": "03_ResNet18_scratch_20F_160px_RGB_VideoClips",
+  "init": "scratch",
+  "max_lr_encoder": 0.0003,
+  "params": 11423554,
+  "gflops_clip": 37.02129,
+  "common": {
+    "protocol": "HMUD-ResNet-60-20F-160px-RGB-VideoClips-v1",
+    "dataset": "sinhhlee/fall-detection-video-clips/1",
+    "urfd_cameras": [
+      "cam0"
+    ],
+    "urfd_cam1_clips": 0,
+    "excluded_clips": 0,
+    "split_sizes": {
+      "train": 797,
+      "val": 243,
+      "test": 217
+    },
+    "manifest_sha256": "aeff9c565d6fbb363ce0fc2fcb6697bfae3f0a01f2fff7542211018cefb940c1",
+    "seed": 42,
+    "epochs": 60,
+    "batch_clips": 8,
+    "frames": 20,
+    "size": 160,
+    "sampling": "midpoint-20",
+    "resize": "letterbox-area",
+    "mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "std": [
+      0.229,
+      0.224,
+      0.225
+    ],
+    "channels": "RGB",
+    "augmentation": "clip-flip0.5-shrink0.9:1.0-p0.5-shift-inside-brightness0.90:1.10-contrast0.85:1.15",
+    "sampler": "shuffle-without-replacement",
+    "class_weights": [
+      0.9094856840567765,
+      1.1429481753407542
+    ],
+    "temporal_pool": "Conv1d-k3-residual-dilation2-mean-max-lastQ-firstQ",
+    "dropout": 0.4,
+    "optimizer": "AdamW",
+    "weight_decay": 0.0005,
+    "warmup_fraction": 0.05,
+    "final_lr_factor": 0.05,
+    "max_lr_head": 0.0003,
+    "smoothing": 0.05,
+    "grad_clip": 5.0,
+    "amp": true,
+    "ema_every": 5,
+    "ema_decay": 0.95,
+    "selection": "EMA/max-val-macro-f1-at-0.5/min-val-ce/earliest",
+    "reference_threshold": 0.5,
+    "threshold_rule": "fixed",
+    "max_lr_encoder": 0.0003,
+    "schedule": "linear-warmup3-cosine",
+    "optimizer_initial_factor": 0.1,
+    "update_layers": "all",
+    "temporal_channels": 128
+  },
+  "title": "03 · ResNet-18 huấn luyện từ đầu · 20 khung/clip · RGB 160 × 160",
+  "device": "Tesla T4",
+  "torch": "2.11.0+cu130",
+  "torchvision": "0.26.0+cu130",
+  "numpy": "2.1.3",
+  "opencv": "4.14.0",
+  "run_id": "20261214T130115787844Z",
+  "resumed": false
+}

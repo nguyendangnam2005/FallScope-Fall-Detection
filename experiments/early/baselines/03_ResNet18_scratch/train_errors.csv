@@ -1,0 +1,5 @@
+﻿clip_path,bg_path,split,label,source,video_id,start_frame,end_frame,fps,width,height,duration_sec,group_id,n_frames,p_fall,pred,pred_at_05,outcome,confidence
+dataset_clips/train/nofall/MCFD_train_chute06_cam5_clip3.mp4,dataset_clips/backgrounds/MCFD_chute06_cam5_bg.png,train,0,MCFD,chute06_cam5,531,628,30.0,720,480,3.27,MCFD/chute06,98,0.7430607676506042,1,1,FP,0.7430607676506042
+dataset_clips/train/fall/GMDCSA24_train_Subject2_Fall_03_clip1.mp4,dataset_clips/backgrounds/GMDCSA24_Subject2_Fall_03_bg.png,train,1,GMDCSA24,Subject2_Fall_03,61,157,29.82,1280,720,3.25,GMDCSA24/Subject2,97,0.3023219406604767,0,0,FN,0.6976780593395233
+dataset_clips/train/nofall/CAUCAFall_train_S5_WalkS5_clip1.mp4,dataset_clips/backgrounds/CAUCAFall_S5_WalkS5_bg.png,train,0,CAUCAFall,S5_WalkS5,80,144,20.0,720,480,3.25,CAUCAFall/S5,65,0.6264277696609497,1,1,FP,0.6264277696609497
+dataset_clips/train/fall/GMDCSA24_train_Subject2_Fall_14_clip1.mp4,dataset_clips/backgrounds/GMDCSA24_Subject2_Fall_14_bg.png,train,1,GMDCSA24,Subject2_Fall_14,86,134,15.0,640,480,3.27,GMDCSA24/Subject2,49,0.430074542760849,0,0,FN,0.569925457239151

@@ -1,0 +1,7 @@
+{
+  "model": "M4",
+  "run_id": "f3b6677e24d0",
+  "threshold": 0.5,
+  "quick": false,
+  "criterion": "val_macro_f1 DESC, val_loss ASC, params ASC, model ASC"
+}

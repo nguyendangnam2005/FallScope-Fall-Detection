@@ -1,0 +1,4 @@
+# Môi trường chạy demo đã kiểm tra trên Python 3.13
+torch==2.9.1
+numpy==2.4.4
+opencv-python==4.13.0.92

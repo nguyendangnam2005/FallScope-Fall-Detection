@@ -1,0 +1,9 @@
+﻿clip_path,outcome,p_fall,actual,pred,frame_in_sample,frame_mp4_0based,positive_cam
+dataset_clips/test/fall/MCFD_test_chute21_cam6_clip1.mp4,TP,0.9999568462371826,1,1,4,21,True
+dataset_clips/test/fall/MCFD_test_chute21_cam3_clip1.mp4,TP,0.9991639852523804,1,1,3,15,True
+dataset_clips/test/nofall/CAUCAFall_test_S10_WalkS10_clip1.mp4,TN,0.002395783318206668,0,0,15,58,True
+dataset_clips/test/nofall/Le2i_test_Coffeeroom02_video70_clip1.mp4,TN,0.008140278980135918,0,0,15,73,True
+dataset_clips/test/fall/MCFD_test_chute22_cam5_clip1.mp4,FN,0.0925188809633255,1,0,16,94,True
+dataset_clips/test/fall/GMDCSA24_test_Subject4_Fall_08_clip1.mp4,FN,0.13553443551063538,1,0,15,87,True
+dataset_clips/test/nofall/URFD_test_adl-35_cam0_clip1.mp4,FP,0.9820687174797058,0,1,3,15,True
+dataset_clips/test/nofall/Le2i_test_Coffeeroom02_video50_clip1.mp4,FP,0.8927163481712341,0,1,3,12,True

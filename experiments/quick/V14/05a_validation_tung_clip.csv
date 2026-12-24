@@ -1,0 +1,11 @@
+﻿clip_path,video_id,source,group_key,label,Dual_p,Dual_pred,Dual_error,Dual_HN_p,Dual_HN_pred,Dual_HN_error,Dual_HN_Rank_p,Dual_HN_Rank_pred,Dual_HN_Rank_error,Dual_case,Dual_HN_case,Dual_HN_Rank_case,Dual_to_Dual_HN_change,Dual_HN_to_Dual_HN_Rank_change,Dual_to_Dual_HN_Rank_change
+dataset_clips/val/fall/CAUCAFall_val_S8_FallForwardS8_clip1.mp4,S8_FallForwardS8,CAUCAFall,CAUCAFall/S8,1,0.4349375,0,1,0.43554905,0,1,0.43294245,0,1,FN,FN,FN,Cùng sai,Cùng sai,Cùng sai
+dataset_clips/val/fall/GMDCSA24_val_Subject3_Fall_15_clip1.mp4,Subject3_Fall_15,GMDCSA24,GMDCSA24/Subject3,1,0.44832277,0,1,0.4484682,0,1,0.44733167,0,1,FN,FN,FN,Cùng sai,Cùng sai,Cùng sai
+dataset_clips/val/fall/Le2i_val_Home02_video36_clip1.mp4,Home02_video36,Le2i,Le2i/Home02,1,0.45835873,0,1,0.45842734,0,1,0.4577642,0,1,FN,FN,FN,Cùng sai,Cùng sai,Cùng sai
+dataset_clips/val/fall/MCFD_val_chute19_cam8_clip1.mp4,chute19_cam8,MCFD,MCFD/chute19,1,0.4559584,0,1,0.4557303,0,1,0.45626792,0,1,FN,FN,FN,Cùng sai,Cùng sai,Cùng sai
+dataset_clips/val/fall/URFD_val_fall-22_cam0_clip1.mp4,fall-22_cam0,URFD,URFD/fall-22,1,0.46077523,0,1,0.4605217,0,1,0.46007895,0,1,FN,FN,FN,Cùng sai,Cùng sai,Cùng sai
+dataset_clips/val/nofall/CAUCAFall_val_S8_WalkS8_clip1.mp4,S8_WalkS8,CAUCAFall,CAUCAFall/S8,0,0.4380615,0,0,0.4386451,0,0,0.43607032,0,0,TN,TN,TN,Cùng đúng,Cùng đúng,Cùng đúng
+dataset_clips/val/nofall/GMDCSA24_val_Subject3_ADL_07_clip1.mp4,Subject3_ADL_07,GMDCSA24,GMDCSA24/Subject3,0,0.4339252,0,0,0.4343304,0,0,0.4328942,0,0,TN,TN,TN,Cùng đúng,Cùng đúng,Cùng đúng
+dataset_clips/val/nofall/Le2i_val_Home02_video46_clip1.mp4,Home02_video46,Le2i,Le2i/Home02,0,0.4558958,0,0,0.4559477,0,0,0.45521742,0,0,TN,TN,TN,Cùng đúng,Cùng đúng,Cùng đúng
+dataset_clips/val/nofall/MCFD_val_chute18_cam7_clip2.mp4,chute18_cam7,MCFD,MCFD/chute18,0,0.43958065,0,0,0.43982175,0,0,0.4382484,0,0,TN,TN,TN,Cùng đúng,Cùng đúng,Cùng đúng
+dataset_clips/val/nofall/URFD_val_adl-32_cam0_clip1.mp4,adl-32_cam0,URFD,URFD/adl-32,0,0.4747439,0,0,0.47396082,0,0,0.47486967,0,0,TN,TN,TN,Cùng đúng,Cùng đúng,Cùng đúng

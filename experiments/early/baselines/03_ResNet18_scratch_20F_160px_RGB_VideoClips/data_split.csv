@@ -1,0 +1,4 @@
+﻿split,no_fall,fall,total,groups,videos
+train,488,309,797,76,403
+val,174,69,243,17,124
+test,157,60,217,19,122

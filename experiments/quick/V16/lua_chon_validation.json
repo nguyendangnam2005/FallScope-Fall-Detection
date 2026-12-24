@@ -1,0 +1,32 @@
+{
+  "run_id": "801b0a01306a_c49d2e4fe8",
+  "threshold": 0.5,
+  "secondary": {
+    "Temporal": 0.5,
+    "Stack": 0.5,
+    "Dilate2": 0.5,
+    "Pyramid": 0.5,
+    "Multi": 0.5,
+    "MultiSE": 0.5
+  },
+  "preferred": "Dilate2",
+  "precision_key": "Dilate2",
+  "precision_fallback": true,
+  "min_val_tp": 0,
+  "epochs": {
+    "Temporal": 3,
+    "Stack": 3,
+    "Dilate2": 3,
+    "Pyramid": 3,
+    "Multi": 3,
+    "MultiSE": 3
+  },
+  "hashes": {
+    "Temporal": "a8c2f8c134feb9739bebbba55430e2b373e9a921267095ee73cfc45c0237b350",
+    "Stack": "d0f199772a1adc49c5e5b5d084cb5e736eb95da2231786a03c12798c43af64a2",
+    "Dilate2": "9697aa6bd850553953959bdc4dbea4986748f49bebef2dcadc9ac7a3a9752034",
+    "Pyramid": "3fc5d38a5c98f407b1fe3d0fb237b04150bae12baad84ede2459255d09b472b1",
+    "Multi": "cd17c050dca1888aa096068544b29bd1ee1cac55811c0391658855e32855b35f",
+    "MultiSE": "3f10fc92c3630695fb729ab7d209ebe54c3dba2a255d5ec12369e2904d23e4cf"
+  }
+}

@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Thử hai video mẫu hoặc mở video từ máy để kiểm tra dấu hiệu té ngã. Có thể chọn một trong bốn mô hình và xem lại từng đoạn.">
+  <meta name="theme-color" content="#f5f7f7">
+  <title>FallScope · Phát hiện té ngã qua video</title>
+  <link rel="icon" href="./mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./style.css">
+  <link rel="preload" href="./vendor/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="./vendor/manrope-vietnamese-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <script type="module" src="./app.js?v=pm-laddernet-rgb-diff-1"></script>
+</head>
+<body>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="#phan-tich"><img src="mark.svg" width="39" height="39" alt=""><span>Fall<b>Scope</b></span></a>
+      <nav aria-label="Điều hướng chính">
+        <a href="#phan-tich">Kiểm tra video</a>
+        <a href="#mo-hinh">Mô hình</a>
+        <a href="#lich-su">Lịch sử</a>
+      </nav>
+      <div class="tools">
+        <button id="help" class="plain"><i data-icon="help"></i>Hướng dẫn</button>
+        <button id="theme" class="icon" aria-label="Đổi giao diện" title="Đổi giao diện"><i data-icon="moon"></i></button>
+      </div>
+    </div>
+  </header>
+  <main class="wrap">
+    <section id="phan-tich" class="page">
+      <div class="intro">
+        <div>
+          <h1>Phát hiện té ngã qua video</h1>
+          <p>Chọn một video mẫu hoặc mở video từ máy, sau đó bấm <strong>Kiểm tra video</strong>.</p>
+        </div>
+        <div class="privacy" title="Video không được gửi lên máy chủ"><i data-icon="shield"></i>Xử lý ngay trên thiết bị</div>
+      </div>
+      <div class="workspace">
+        <article id="inputCard" class="card">
+          <div class="cardTitle">
+            <h2>Video đã chọn</h2>
+            <button class="secondary" id="change"><i data-icon="upload"></i>Mở video từ máy</button>
+          </div>
+          <input id="file" type="file" hidden accept="video/*,.avi,.mkv,.mov,.mp4,.webm,.m4v">
+          <div id="drop" class="drop" hidden>
+            <i data-icon="film"></i>
+            <h3>Kéo và thả video vào đây</h3>
+            <p>MP4, MOV, AVI, WebM hoặc MKV</p>
+            <button class="primary" id="pick"><i data-icon="upload"></i>Chọn video</button>
+            <small>Tối đa 200 MB · 3 phút</small>
+          </div>
+          <div id="preview">
+            <video id="player" controls playsinline preload="metadata" poster="video/01-te-nga.jpg" muted aria-label="Video đang chọn"></video>
+            <div class="fileInfo" id="localInfo" hidden>
+              <i data-icon="film"></i>
+              <div><strong id="filename"></strong><small id="metadata"></small></div>
+              <button id="remove" class="icon" aria-label="Bỏ video" title="Bỏ video"><i data-icon="trash"></i></button>
+            </div>
+          </div>
+          <div class="sampleTitle"><h3>Video mẫu</h3><button id="credit" class="link">Nguồn video</button></div>
+          <div class="samples" aria-label="Video mẫu">
+            <div class="sampleItem">
+              <button id="sample" class="choose" data-clip="01-te-nga" aria-pressed="true">
+                <img src="video/01-te-nga.jpg" alt="" width="76" height="52">
+                <span>Ngã về trước<small>3,25 giây</small></span>
+              </button>
+              <a class="icon" href="video/01-te-nga.mp4" download="01-te-nga.mp4" title="Tải video ngã về trước" aria-label="Tải video ngã về trước"><i data-icon="download"></i></a>
+            </div>
+            <div class="sampleItem">
+              <button id="walking" class="choose" data-clip="02-di-bo" aria-pressed="false">
+                <img src="video/02-di-bo.jpg" alt="" width="76" height="52">
+                <span>Đi bộ<small>3,25 giây</small></span>
+              </button>
+              <a class="icon" href="video/02-di-bo.mp4" download="02-di-bo.mp4" title="Tải video đi bộ" aria-label="Tải video đi bộ"><i data-icon="download"></i></a>
+            </div>
+          </div>
+        </article>
+        <article id="modelCard" class="card">
+          <div class="cardTitle"><h2 id="modelLabel">Mô hình phân tích</h2><a class="link detail" href="#mo-hinh">Tìm hiểu thêm</a></div>
+          <div role="radiogroup" aria-labelledby="modelLabel" id="choices"></div>
+          <button class="primary action" id="analyze"><i data-icon="scan"></i>Kiểm tra video</button>
+        </article>
+      </div>
+      <div id="notice" role="alert" hidden></div>
+      <section class="card" id="progress" aria-live="polite" hidden>
+        <div class="cardTitle"><h2><i data-icon="loader"></i><span id="status"></span></h2><button class="link" id="stop">Hủy</button></div>
+        <progress id="meter" max="100" value="0" aria-label="Tiến độ"></progress>
+      </section>
+      <section class="card" id="result" aria-live="polite" tabindex="-1" hidden></section>
+    </section>
+    <section id="mo-hinh" class="page" hidden>
+      <div class="intro"><div><h1>Thư viện mô hình</h1><p>Cả bốn mô hình đều đọc 20 khung hình cho mỗi đoạn video.</p></div></div>
+      <div id="catalog"></div>
+      <p class="note">Điểm dự đoán phụ thuộc vào từng mô hình. Ngưỡng mặc định là 50%. Hãy xem lại video để xác nhận từng cảnh báo.</p>
+    </section>
+    <section id="lich-su" class="page" hidden>
+      <div class="intro">
+        <div><h1>Lịch sử phân tích</h1><p>Lưu tối đa 30 kết quả trên trình duyệt này. Không lưu nội dung video.</p></div>
+        <button class="secondary" id="clear"><i data-icon="trash"></i>Xóa lịch sử</button>
+      </div>
+      <div id="history"></div>
+    </section>
+    <noscript>Vui lòng bật JavaScript để chạy mô hình trên thiết bị.</noscript>
+  </main>
+  <footer class="wrap"><span>MP4, AVI, MOV, MKV, WebM · Tối đa 200 MB và 3 phút</span><span>Hãy xem lại video để xác nhận kết quả.</span></footer>
+  <dialog id="modal" aria-labelledby="dialogTitle">
+    <div class="cardTitle"><h2 id="dialogTitle"></h2><button class="icon" id="close" aria-label="Đóng"><i data-icon="close"></i></button></div>
+    <div id="dialogBody"></div>
+  </dialog>
+</body>
+</html>

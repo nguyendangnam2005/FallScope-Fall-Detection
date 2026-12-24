@@ -1,0 +1,15 @@
+{
+  "run_id": "f6c8768eb5ba_13aad677f0",
+  "threshold": 0.5,
+  "preferred": "Lag1",
+  "epochs": {
+    "RGB": 18,
+    "Lag1": 25,
+    "Lag1_4": 16
+  },
+  "hashes": {
+    "RGB": "036043f1922fdc231d0cb6923ac4d586b29e1b029e8122d5f69bcda58bb6c444",
+    "Lag1": "9afe0918839bf7f48f42f011c02c0569bc48a972733f42a6f8e911bab0424872",
+    "Lag1_4": "f50290d9c264696df582f2fd74c7aeb2cca527935acea47464e96032da5d20db"
+  }
+}

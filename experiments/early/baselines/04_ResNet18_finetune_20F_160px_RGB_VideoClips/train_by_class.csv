@@ -1,0 +1,3 @@
+﻿label,name,precision,recall,f1,support
+0,Không ngã,1.0,1.0,1.0,488
+1,Té ngã,1.0,1.0,1.0,309

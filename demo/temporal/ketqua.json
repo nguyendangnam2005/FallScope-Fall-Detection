@@ -1,0 +1,26 @@
+{
+  "CAUCAFall_test_S9_FallForwardS9_clip1.mp4": {
+    "quick": false,
+    "model": "Temporal V15",
+    "epoch": 27,
+    "p_fall": 0.9698694944381714,
+    "threshold": 0.5,
+    "label": "Fall",
+    "archive": 0.969814,
+    "case": "TP",
+    "video": "S9_FallForwardS9",
+    "file": "resnet/02_Demo/clip/CAUCAFall_test_S9_FallForwardS9_clip1.mp4"
+  },
+  "CAUCAFall_test_S9_SitDownS9_clip1.mp4": {
+    "quick": false,
+    "model": "Temporal V15",
+    "epoch": 27,
+    "p_fall": 0.4802200496196747,
+    "threshold": 0.5,
+    "label": "No-Fall",
+    "archive": 0.47971696,
+    "case": "TN",
+    "video": "S9_SitDownS9",
+    "file": "resnet/02_Demo/clip/CAUCAFall_test_S9_SitDownS9_clip1.mp4"
+  }
+}

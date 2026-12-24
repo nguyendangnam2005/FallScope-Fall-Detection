@@ -1,0 +1,9 @@
+﻿clip_path,source,video_id,group_key,duration_sec,label,RGB_p,RGB_pred,RGB_error,RGB_Delta_p,RGB_Delta_pred,RGB_Delta_error,RGB_Delta_SE_p,RGB_Delta_SE_pred,RGB_Delta_SE_error,n_errors,RGB_case,RGB_Delta_case,RGB_Delta_SE_case,RGB_Delta_change,RGB_Delta_SE_change
+dataset_clips/test/fall/GMDCSA24_test_Subject4_Fall_09_clip1.mp4,GMDCSA24,Subject4_Fall_09,GMDCSA24/Subject4,3.25,1,0.50519544,1,0,0.44567278,0,1,0.5563544,1,0,1,TP,FN,TP,Sai mới,Sửa được
+dataset_clips/test/fall/GMDCSA24_test_Subject4_Fall_13_clip1.mp4,GMDCSA24,Subject4_Fall_13,GMDCSA24/Subject4,3.25,1,0.5349229,1,0,0.42022777,0,1,0.5227504,1,0,1,TP,FN,TP,Sai mới,Sửa được
+dataset_clips/test/nofall/CAUCAFall_test_S10_PickupobjectS10_clip1.mp4,CAUCAFall,S10_PickupobjectS10,CAUCAFall/S10,3.25,0,0.39463103,0,0,0.4400669,0,0,0.5249046,1,1,1,TN,TN,FP,Cùng đúng,Sai mới
+dataset_clips/test/nofall/GMDCSA24_test_Subject4_ADL_05_clip1.mp4,GMDCSA24,Subject4_ADL_05,GMDCSA24/Subject4,3.25,0,0.91266996,1,1,0.4754683,0,0,0.53516674,1,1,2,FP,TN,FP,Sửa được,Sai mới
+dataset_clips/test/nofall/GMDCSA24_test_Subject4_ADL_15_clip1.mp4,GMDCSA24,Subject4_ADL_15,GMDCSA24/Subject4,3.25,0,0.46838027,0,0,0.42085245,0,0,0.56729245,1,1,1,TN,TN,FP,Cùng đúng,Sai mới
+dataset_clips/test/nofall/GMDCSA24_test_Subject4_ADL_16_clip2.mp4,GMDCSA24,Subject4_ADL_16,GMDCSA24/Subject4,3.25,0,0.40677357,0,0,0.42196864,0,0,0.56234175,1,1,1,TN,TN,FP,Cùng đúng,Sai mới
+dataset_clips/test/nofall/GMDCSA24_test_Subject4_ADL_19_clip1.mp4,GMDCSA24,Subject4_ADL_19,GMDCSA24/Subject4,3.25,0,0.87120116,1,1,0.30918014,0,0,0.56159055,1,1,2,FP,TN,FP,Sửa được,Sai mới
+dataset_clips/test/nofall/Le2i_test_Coffeeroom02_video69_clip2.mp4,Le2i,Coffeeroom02_video69,Le2i/Coffeeroom02,3.24,0,0.10136684,0,0,0.4935001,0,0,0.6090301,1,1,1,TN,TN,FP,Cùng đúng,Sai mới

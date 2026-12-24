@@ -1,0 +1,7 @@
+﻿mode,model,name,selected,val_precision,val_recall,val_macro_f1,alerts,threshold,FP,FN,TP,TN,accuracy,recall,precision,macro_f1
+Chính,Dual,Hai nhánh V13,False,0.0,0.0,0.3333333333333333,0,0.5,0,5,0,5,0.5,0.0,0.0,0.3333333333333333
+Precision,Dual,Hai nhánh V13,False,0.0,0.0,0.3333333333333333,0,0.5,0,5,0,5,0.5,0.0,0.0,0.3333333333333333
+Chính,Dual_HN,Hai nhánh + HN,True,0.0,0.0,0.3333333333333333,0,0.5,0,5,0,5,0.5,0.0,0.0,0.3333333333333333
+Precision,Dual_HN,Hai nhánh + HN,True,0.0,0.0,0.3333333333333333,0,0.5,0,5,0,5,0.5,0.0,0.0,0.3333333333333333
+Chính,Dual_HN_Rank,Hai nhánh + HN + Rank,False,0.0,0.0,0.3333333333333333,0,0.5,0,5,0,5,0.5,0.0,0.0,0.3333333333333333
+Precision,Dual_HN_Rank,Hai nhánh + HN + Rank,False,0.0,0.0,0.3333333333333333,0,0.5,0,5,0,5,0.5,0.0,0.0,0.3333333333333333

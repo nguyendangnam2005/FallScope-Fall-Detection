@@ -1,0 +1,16 @@
+﻿clip_path,video_id,source,group_key,label,Dual_p,Dual_pred,Dual_error,Dual_TSM_p,Dual_TSM_pred,Dual_TSM_error,Dual_TSM_Drop_p,Dual_TSM_Drop_pred,Dual_TSM_Drop_error,Dual_case,Dual_TSM_case,Dual_TSM_Drop_case,Dual_to_Dual_TSM_change,Dual_TSM_to_Dual_TSM_Drop_change,Dual_to_Dual_TSM_Drop_change
+dataset_clips/val/fall/CAUCAFall_val_S8_FallRightS8_clip1.mp4,S8_FallRightS8,CAUCAFall,CAUCAFall/S8,1,0.7330221,1,0,0.6885731,1,0,0.47307143,0,1,TP,TP,FN,Cùng đúng,Sai mới,Sai mới
+dataset_clips/val/fall/GMDCSA24_val_Subject3_Fall_07_clip1.mp4,Subject3_Fall_07,GMDCSA24,GMDCSA24/Subject3,1,0.60678977,1,0,0.4544154,0,1,0.5029106,1,0,TP,FN,TP,Sai mới,Sửa được,Cùng đúng
+dataset_clips/val/fall/GMDCSA24_val_Subject3_Fall_10_clip1.mp4,Subject3_Fall_10,GMDCSA24,GMDCSA24/Subject3,1,0.46323177,0,1,0.2640736,0,1,0.50240326,1,0,FN,FN,TP,Cùng sai,Sửa được,Sửa được
+dataset_clips/val/fall/GMDCSA24_val_Subject3_Fall_18_clip1.mp4,Subject3_Fall_18,GMDCSA24,GMDCSA24/Subject3,1,0.5897164,1,0,0.4496645,0,1,0.529233,1,0,TP,FN,TP,Sai mới,Sửa được,Cùng đúng
+dataset_clips/val/fall/MCFD_val_chute19_cam2_clip1.mp4,chute19_cam2,MCFD,MCFD/chute19,1,0.6568234,1,0,0.5931675,1,0,0.47875732,0,1,TP,TP,FN,Cùng đúng,Sai mới,Sai mới
+dataset_clips/val/fall/MCFD_val_chute19_cam5_clip1.mp4,chute19_cam5,MCFD,MCFD/chute19,1,0.7169128,1,0,0.41984123,0,1,0.5122046,1,0,TP,FN,TP,Sai mới,Sửa được,Cùng đúng
+dataset_clips/val/fall/MCFD_val_chute19_cam7_clip1.mp4,chute19_cam7,MCFD,MCFD/chute19,1,0.7240174,1,0,0.5567611,1,0,0.3311738,0,1,TP,TP,FN,Cùng đúng,Sai mới,Sai mới
+dataset_clips/val/fall/URFD_val_fall-25_cam0_clip1.mp4,fall-25_cam0,URFD,URFD/fall-25,1,0.9640178,1,0,0.82608134,1,0,0.487011,0,1,TP,TP,FN,Cùng đúng,Sai mới,Sai mới
+dataset_clips/val/nofall/GMDCSA24_val_Subject3_ADL_11_clip1.mp4,Subject3_ADL_11,GMDCSA24,GMDCSA24/Subject3,0,0.3924387,0,0,0.307813,0,0,0.55766463,1,1,TN,TN,FP,Cùng đúng,Sai mới,Sai mới
+dataset_clips/val/nofall/GMDCSA24_val_Subject3_ADL_16_clip2.mp4,Subject3_ADL_16,GMDCSA24,GMDCSA24/Subject3,0,0.6829439,1,1,0.46219996,0,0,0.5261982,1,1,FP,TN,FP,Sửa được,Sai mới,Cùng sai
+dataset_clips/val/nofall/Le2i_val_Home02_video40_clip2.mp4,Home02_video40,Le2i,Le2i/Home02,0,0.46845627,0,0,0.52329856,1,1,0.39387304,0,0,TN,FP,TN,Sai mới,Sửa được,Cùng đúng
+dataset_clips/val/nofall/MCFD_val_chute20_cam5_clip3.mp4,chute20_cam5,MCFD,MCFD/chute20,0,0.48188052,0,0,0.5769964,1,1,0.38199735,0,0,TN,FP,TN,Sai mới,Sửa được,Cùng đúng
+dataset_clips/val/nofall/URFD_val_adl-30_cam0_clip2.mp4,adl-30_cam0,URFD,URFD/adl-30,0,0.4758565,0,0,0.40118918,0,0,0.55700207,1,1,TN,TN,FP,Cùng đúng,Sai mới,Sai mới
+dataset_clips/val/nofall/URFD_val_adl-31_cam0_clip1.mp4,adl-31_cam0,URFD,URFD/adl-31,0,0.47806433,0,0,0.23414387,0,0,0.50174713,1,1,TN,TN,FP,Cùng đúng,Sai mới,Sai mới
+dataset_clips/val/nofall/URFD_val_adl-32_cam0_clip1.mp4,adl-32_cam0,URFD,URFD/adl-32,0,0.7364006,1,1,0.31573597,0,0,0.70796025,1,1,FP,TN,FP,Sửa được,Sai mới,Cùng sai

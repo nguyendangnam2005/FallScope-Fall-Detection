@@ -1,0 +1,8 @@
+﻿clip_path,video_id,source,group_key,label,Dual_p,Dual_pred,Dual_error,Dual_TSM_p,Dual_TSM_pred,Dual_TSM_error,Dual_TSM_Drop_p,Dual_TSM_Drop_pred,Dual_TSM_Drop_error,Dual_case,Dual_TSM_case,Dual_TSM_Drop_case,Dual_to_Dual_TSM_change,Dual_TSM_to_Dual_TSM_Drop_change,Dual_to_Dual_TSM_Drop_change
+dataset_clips/val/fall/CAUCAFall_val_S8_FallForwardS8_clip1.mp4,S8_FallForwardS8,CAUCAFall,CAUCAFall/S8,1,0.4349375,0,1,0.4372601,0,1,0.4951747,0,1,FN,FN,FN,Cùng sai,Cùng sai,Cùng sai
+dataset_clips/val/fall/GMDCSA24_val_Subject3_Fall_15_clip1.mp4,Subject3_Fall_15,GMDCSA24,GMDCSA24/Subject3,1,0.44832277,0,1,0.44800878,0,1,0.50796,1,0,FN,FN,TP,Cùng sai,Sửa được,Sửa được
+dataset_clips/val/fall/Le2i_val_Home02_video36_clip1.mp4,Home02_video36,Le2i,Le2i/Home02,1,0.45835873,0,1,0.45930287,0,1,0.51936334,1,0,FN,FN,TP,Cùng sai,Sửa được,Sửa được
+dataset_clips/val/fall/MCFD_val_chute19_cam8_clip1.mp4,chute19_cam8,MCFD,MCFD/chute19,1,0.4559584,0,1,0.4531918,0,1,0.52350557,1,0,FN,FN,TP,Cùng sai,Sửa được,Sửa được
+dataset_clips/val/fall/URFD_val_fall-22_cam0_clip1.mp4,fall-22_cam0,URFD,URFD/fall-22,1,0.46077523,0,1,0.45900944,0,1,0.5166204,1,0,FN,FN,TP,Cùng sai,Sửa được,Sửa được
+dataset_clips/val/nofall/Le2i_val_Home02_video46_clip1.mp4,Home02_video46,Le2i,Le2i/Home02,0,0.4558958,0,0,0.45628023,0,0,0.51870614,1,1,TN,TN,FP,Cùng đúng,Sai mới,Sai mới
+dataset_clips/val/nofall/URFD_val_adl-32_cam0_clip1.mp4,adl-32_cam0,URFD,URFD/adl-32,0,0.4747439,0,0,0.47151956,0,0,0.54895246,1,1,TN,TN,FP,Cùng đúng,Sai mới,Sai mới

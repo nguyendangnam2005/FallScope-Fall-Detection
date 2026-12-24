@@ -1,0 +1,32 @@
+{
+  "run_id": "2c90acfad47f_0dde94d44c",
+  "threshold": 0.5,
+  "secondary": {
+    "Dual": 0.5,
+    "Shallow": 0.5,
+    "Deep": 0.5,
+    "Dilated": 0.5,
+    "Temporal": 0.5,
+    "AttnPool": 0.5
+  },
+  "preferred": "Shallow",
+  "precision_key": "Shallow",
+  "precision_fallback": true,
+  "min_val_tp": 0,
+  "epochs": {
+    "Dual": 3,
+    "Shallow": 2,
+    "Deep": 3,
+    "Dilated": 2,
+    "Temporal": 3,
+    "AttnPool": 3
+  },
+  "hashes": {
+    "Dual": "90630e958568d33089a4a2d2c94c3a318f4e45f55d87ce9c6dac1e81909a8cda",
+    "Shallow": "05479bdc05b40e2491436509537546e6358b0f925c4c8d4eda91ee731354b550",
+    "Deep": "1fb563647e40ccf4874acb4cdc20d609542dc43adadf0758b3adb2faf96932ec",
+    "Dilated": "2942c3f1c77189f23ba195110f02ce2671d42b8437296ec28ddab0ea66894da4",
+    "Temporal": "ea00a56e98d05ca4e869a51dbe388bc28941e4e5edf336fbed381413d759e26d",
+    "AttnPool": "82a1c83a928686ba99f832b9eb3603bfaa43f00c8af9139cb90521821681b061"
+  }
+}

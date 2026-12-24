@@ -1,0 +1,19 @@
+﻿model,layer,shape,params
+ResNet RGB,stem,"(24, 80, 80)",696
+ResNet RGB,stage1,"(32, 40, 40)",17088
+ResNet RGB,stage2,"(64, 20, 20)",131712
+ResNet RGB,stage3,"(128, 10, 10)",525568
+ResNet RGB,pool,"(128, 1, 1)",0
+ResNet RGB,head,512 → 2,1026
+ResNet Δ1,stem,"(24, 80, 80)",696
+ResNet Δ1,stage1,"(32, 40, 40)",17088
+ResNet Δ1,stage2,"(64, 20, 20)",131712
+ResNet Δ1,stage3,"(128, 10, 10)",525568
+ResNet Δ1,pool,"(128, 1, 1)",0
+ResNet Δ1,head,512 → 2,1026
+ResNet Δ1 + Δ4,stem,"(24, 80, 80)",696
+ResNet Δ1 + Δ4,stage1,"(32, 40, 40)",17088
+ResNet Δ1 + Δ4,stage2,"(64, 20, 20)",131712
+ResNet Δ1 + Δ4,stage3,"(128, 10, 10)",525568
+ResNet Δ1 + Δ4,pool,"(128, 1, 1)",0
+ResNet Δ1 + Δ4,head,512 → 2,1026

@@ -1,0 +1,4 @@
+﻿model,name,best_epoch,n,correct,TN,FP,FN,TP,test_accuracy_pct,test_macro_f1_pct,test_precision_fall_pct,test_recall_fall_pct,test_f1_fall_pct,test_roc_auc_pct
+RGB_Delta,RGB + Δ,1,10,5,5,0,5,0,50.0,33.33333333333333,0.0,0.0,0.0,56.00000000000001
+Centered_Delta,Trừ ảnh TB + Δ,2,10,5,5,0,5,0,50.0,33.33333333333333,0.0,0.0,0.0,52.0
+Centered_Delta_HN,Trừ ảnh TB + Δ + HN,2,10,5,5,0,5,0,50.0,33.33333333333333,0.0,0.0,0.0,52.0

@@ -1,0 +1,7 @@
+﻿model,mode,threshold,FP,FN,TP,TN,accuracy,recall,precision,macro_f1
+Hai nhánh,Chính,0.5,0,5,0,5,0.5,0.0,0.0,0.3333333333333333
+Hai nhánh,Phụ,0.5,0,5,0,5,0.5,0.0,0.0,0.3333333333333333
+Hai nhánh + TSM,Chính,0.5,0,5,0,5,0.5,0.0,0.0,0.3333333333333333
+Hai nhánh + TSM,Phụ,0.5,0,5,0,5,0.5,0.0,0.0,0.3333333333333333
+Hai nhánh + TSM + tắt RGB,Chính,0.5,2,2,3,3,0.6,0.6,0.6,0.6
+Hai nhánh + TSM + tắt RGB,Phụ,0.5,2,2,3,3,0.6,0.6,0.6,0.6

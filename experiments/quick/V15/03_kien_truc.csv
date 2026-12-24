@@ -1,0 +1,7 @@
+﻿model,blocks,n_blocks,pool_mode,params,gmac_clip
+Dual,1/2/2,5,mean,676522,2.776065024
+Shallow,1/1/1,3,mean,307114,1.596417024
+Deep,2/3/2,7,mean,769066,3.955713024
+Dilated,1/2/2,5,dilated,676522,2.776065024
+Temporal,1/2/2,5,temporal,693546,2.776400384
+AttnPool,1/2/2,5,attention,676650,2.776067584

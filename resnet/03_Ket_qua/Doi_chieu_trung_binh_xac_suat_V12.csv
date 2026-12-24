@@ -1,0 +1,49 @@
+﻿Tập,Nguồn,Cấu hình V12,Ngưỡng,TN,Báo nhầm,Bỏ sót,TP,Accuracy (%),Macro-F1 (%),Recall Fall (%)
+Validation,Tất cả,RGB + Δ,0.5,161,13,19,50,86.831,83.359,72.464
+Validation,Tất cả,Trừ ảnh TB + Δ + HN,0.5,161,13,21,48,86.008,82.148,69.565
+Validation,Tất cả,Trung bình hai xác suất,0.5,161,13,20,49,86.42,82.757,71.014
+Validation,Tất cả,Trung bình hai xác suất,0.47,161,13,17,52,87.654,84.545,75.362
+Validation,CAUCAFall,RGB + Δ,0.5,5,0,2,3,80.0,79.167,60.0
+Validation,CAUCAFall,Trừ ảnh TB + Δ + HN,0.5,5,0,2,3,80.0,79.167,60.0
+Validation,CAUCAFall,Trung bình hai xác suất,0.5,5,0,3,2,70.0,67.033,40.0
+Validation,CAUCAFall,Trung bình hai xác suất,0.47,5,0,2,3,80.0,79.167,60.0
+Validation,GMDCSA24,RGB + Δ,0.5,39,7,5,16,82.09,79.697,76.19
+Validation,GMDCSA24,Trừ ảnh TB + Δ + HN,0.5,44,2,6,15,88.06,85.307,71.429
+Validation,GMDCSA24,Trung bình hai xác suất,0.5,43,3,5,16,88.06,85.745,76.19
+Validation,GMDCSA24,Trung bình hai xác suất,0.47,43,3,5,16,88.06,85.745,76.19
+Validation,Le2i,RGB + Δ,0.5,48,3,0,7,94.828,89.661,100.0
+Validation,Le2i,Trừ ảnh TB + Δ + HN,0.5,43,8,1,6,84.483,73.835,85.714
+Validation,Le2i,Trung bình hai xác suất,0.5,44,7,0,7,87.931,79.649,100.0
+Validation,Le2i,Trung bình hai xác suất,0.47,44,7,0,7,87.931,79.649,100.0
+Validation,MCFD,RGB + Δ,0.5,62,2,12,20,85.417,81.965,62.5
+Validation,MCFD,Trừ ảnh TB + Δ + HN,0.5,64,0,11,21,88.542,85.666,65.625
+Validation,MCFD,Trung bình hai xác suất,0.5,63,1,12,20,86.458,83.06,62.5
+Validation,MCFD,Trung bình hai xác suất,0.47,63,1,10,22,88.542,85.985,68.75
+Validation,URFD,RGB + Δ,0.5,7,1,0,4,91.667,91.111,100.0
+Validation,URFD,Trừ ảnh TB + Δ + HN,0.5,5,3,1,3,66.667,65.714,75.0
+Validation,URFD,Trung bình hai xác suất,0.5,6,2,0,4,83.333,82.857,100.0
+Validation,URFD,Trung bình hai xác suất,0.47,6,2,0,4,83.333,82.857,100.0
+Test,Tất cả,RGB + Δ,0.5,129,28,4,56,85.253,83.372,93.333
+Test,Tất cả,Trừ ảnh TB + Δ + HN,0.5,148,9,15,45,88.94,85.724,75.0
+Test,Tất cả,Trung bình hai xác suất,0.5,137,20,9,51,86.636,84.146,85.0
+Test,Tất cả,Trung bình hai xác suất,0.47,130,27,6,54,84.793,82.666,90.0
+Test,CAUCAFall,RGB + Δ,0.5,9,1,0,10,95.0,94.987,100.0
+Test,CAUCAFall,Trừ ảnh TB + Δ + HN,0.5,9,1,2,8,85.0,84.962,80.0
+Test,CAUCAFall,Trung bình hai xác suất,0.5,9,1,2,8,85.0,84.962,80.0
+Test,CAUCAFall,Trung bình hai xác suất,0.47,9,1,2,8,85.0,84.962,80.0
+Test,GMDCSA24,RGB + Δ,0.5,9,26,3,14,44.231,43.71,82.353
+Test,GMDCSA24,Trừ ảnh TB + Δ + HN,0.5,34,1,7,10,84.615,80.451,58.824
+Test,GMDCSA24,Trung bình hai xác suất,0.5,21,14,4,13,65.385,64.545,76.471
+Test,GMDCSA24,Trung bình hai xác suất,0.47,15,20,2,15,57.692,57.692,88.235
+Test,Le2i,RGB + Δ,0.5,35,1,0,12,97.917,97.296,100.0
+Test,Le2i,Trừ ảnh TB + Δ + HN,0.5,36,0,0,12,100.0,100.0,100.0
+Test,Le2i,Trung bình hai xác suất,0.5,35,1,0,12,97.917,97.296,100.0
+Test,Le2i,Trung bình hai xác suất,0.47,35,1,0,12,97.917,97.296,100.0
+Test,MCFD,RGB + Δ,0.5,64,0,1,15,98.75,97.999,93.75
+Test,MCFD,Trừ ảnh TB + Δ + HN,0.5,61,3,2,14,93.75,90.456,87.5
+Test,MCFD,Trung bình hai xác suất,0.5,63,1,2,14,96.25,93.998,87.5
+Test,MCFD,Trung bình hai xác suất,0.47,63,1,2,14,96.25,93.998,87.5
+Test,URFD,RGB + Δ,0.5,12,0,0,5,100.0,100.0,100.0
+Test,URFD,Trừ ảnh TB + Δ + HN,0.5,8,4,4,1,52.941,43.333,20.0
+Test,URFD,Trung bình hai xác suất,0.5,9,3,1,4,76.471,74.242,80.0
+Test,URFD,Trung bình hai xác suất,0.47,8,4,0,5,76.471,75.714,100.0

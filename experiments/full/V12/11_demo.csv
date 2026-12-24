@@ -1,0 +1,4 @@
+﻿model,p_fall,predicted
+RGB + Δ,0.5392106771469116,Fall
+Trừ ảnh TB + Δ,0.6475753784179688,Fall
+Trừ ảnh TB + Δ + HN,0.6171088814735413,Fall

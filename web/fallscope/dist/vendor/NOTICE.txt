@@ -1,0 +1,12 @@
+ONNX Runtime Web 1.26.0 (MIT). See onnxruntime-license.txt.
+https://github.com/microsoft/onnxruntime
+
+Manrope variable font (SIL Open Font License). See manrope-license.txt.
+https://github.com/sharanda/manrope
+
+@ffmpeg/core 0.12.10 is distributed unmodified (WASM compressed with gzip).
+GPL-2.0-or-later. See ffmpeg-license.txt.
+Source, third-party libraries and build scripts:
+https://github.com/ffmpegwasm/ffmpeg.wasm/tree/v0.12.10
+https://github.com/ffmpegwasm/ffmpeg.wasm
+https://www.npmjs.com/package/@ffmpeg/core/v/0.12.10

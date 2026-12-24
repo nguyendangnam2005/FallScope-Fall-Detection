@@ -1,0 +1,13 @@
+{
+  "model": "M4",
+  "run_id": "29bfce0c4f6b_267081a305",
+  "threshold": 0.5,
+  "quick": false,
+  "epochs": {
+    "M1": 11,
+    "M2": 13,
+    "M3": 8,
+    "M4": 13
+  },
+  "criterion": "val_macro_f1 DESC, val_loss ASC, params ASC, model ASC"
+}

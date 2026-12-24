@@ -1,0 +1,11 @@
+﻿mode,model,source,n,threshold,FP,FN,TP,TN,accuracy,recall,precision,macro_f1
+Chính,Dilate2,CAUCAFall,2,0.5,0,1,0,1,0.5,0.0,0.0,0.3333333333333333
+Chính,Dilate2,GMDCSA24,2,0.5,0,1,0,1,0.5,0.0,0.0,0.3333333333333333
+Chính,Dilate2,Le2i,2,0.5,0,1,0,1,0.5,0.0,0.0,0.3333333333333333
+Chính,Dilate2,MCFD,2,0.5,0,1,0,1,0.5,0.0,0.0,0.3333333333333333
+Chính,Dilate2,URFD,2,0.5,0,1,0,1,0.5,0.0,0.0,0.3333333333333333
+Precision,Dilate2,CAUCAFall,2,0.5,0,1,0,1,0.5,0.0,0.0,0.3333333333333333
+Precision,Dilate2,GMDCSA24,2,0.5,0,1,0,1,0.5,0.0,0.0,0.3333333333333333
+Precision,Dilate2,Le2i,2,0.5,0,1,0,1,0.5,0.0,0.0,0.3333333333333333
+Precision,Dilate2,MCFD,2,0.5,0,1,0,1,0.5,0.0,0.0,0.3333333333333333
+Precision,Dilate2,URFD,2,0.5,0,1,0,1,0.5,0.0,0.0,0.3333333333333333

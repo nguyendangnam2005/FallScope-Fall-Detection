@@ -1,0 +1,2 @@
+﻿clip_path,video_id,source,group_key,label,RGB_Delta_p,RGB_Delta_pred,RGB_Delta_error,Centered_Delta_p,Centered_Delta_pred,Centered_Delta_error,Centered_Delta_HN_p,Centered_Delta_HN_pred,Centered_Delta_HN_error,RGB_Delta_case,Centered_Delta_case,Centered_Delta_HN_case,RGB_Delta_to_Centered_Delta_change,Centered_Delta_to_Centered_Delta_HN_change,RGB_Delta_to_Centered_Delta_HN_change
+dataset_clips/val/nofall/GMDCSA24_val_Subject3_ADL_06_clip2.mp4,Subject3_ADL_06,GMDCSA24,GMDCSA24/Subject3,0,0.56137264,1,1,0.52178335,1,1,0.47720775,0,0,FP,FP,TN,Cùng sai,Sửa được,Sửa được

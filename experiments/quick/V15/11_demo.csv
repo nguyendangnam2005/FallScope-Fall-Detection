@@ -1,0 +1,7 @@
+﻿model,p_fall,predicted,precision_label,precision_selected
+Đối chứng 5 khối,0.4349375367164612,No-Fall,No-Fall,False
+Gọn 3 khối,0.48557066917419434,No-Fall,No-Fall,True
+Sâu 7 khối,0.49017956852912903,No-Fall,No-Fall,False
+Tích chập giãn,0.4573344588279724,No-Fall,No-Fall,False
+Residual thời gian,0.43578314781188965,No-Fall,No-Fall,False
+Gộp có chú ý,0.4349322021007538,No-Fall,No-Fall,False

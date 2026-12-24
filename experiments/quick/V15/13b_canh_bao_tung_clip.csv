@@ -1,0 +1,11 @@
+﻿clip_path,source,group_key,label,Chính_p,Chính_pred,Chính_case,Precision_p,Precision_pred,Precision_case
+dataset_clips/test/fall/CAUCAFall_test_S9_FallForwardS9_clip1.mp4,CAUCAFall,CAUCAFall/S9,1,0.49335542,0,FN,0.49335542,0,FN
+dataset_clips/test/fall/GMDCSA24_test_Subject4_Fall_14_clip1.mp4,GMDCSA24,GMDCSA24/Subject4,1,0.51860476,1,TP,0.51860476,1,TP
+dataset_clips/test/fall/Le2i_test_Coffeeroom02_video64_clip1.mp4,Le2i,Le2i/Coffeeroom02,1,0.4971948,0,FN,0.4971948,0,FN
+dataset_clips/test/fall/MCFD_test_chute22_cam6_clip1.mp4,MCFD,MCFD/chute22,1,0.5075779,1,TP,0.5075779,1,TP
+dataset_clips/test/fall/URFD_test_fall-29_cam0_clip1.mp4,URFD,URFD/fall-29,1,0.5115693,1,TP,0.5115693,1,TP
+dataset_clips/test/nofall/CAUCAFall_test_S9_SitDownS9_clip1.mp4,CAUCAFall,CAUCAFall/S9,0,0.49312845,0,TN,0.49312845,0,TN
+dataset_clips/test/nofall/GMDCSA24_test_Subject4_ADL_08_clip2.mp4,GMDCSA24,GMDCSA24/Subject4,0,0.5265145,1,FP,0.5265145,1,FP
+dataset_clips/test/nofall/Le2i_test_Coffeeroom02_video60_clip2.mp4,Le2i,Le2i/Coffeeroom02,0,0.49528223,0,TN,0.49528223,0,TN
+dataset_clips/test/nofall/MCFD_test_chute23_cam6_clip2.mp4,MCFD,MCFD/chute23,0,0.5046001,1,FP,0.5046001,1,FP
+dataset_clips/test/nofall/URFD_test_adl-40_cam0_clip1.mp4,URFD,URFD/adl-40,0,0.5012881,1,FP,0.5012881,1,FP

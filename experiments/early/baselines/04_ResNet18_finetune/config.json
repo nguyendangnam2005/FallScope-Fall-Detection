@@ -1,0 +1,60 @@
+{
+  "model": "04_ResNet18_finetune",
+  "init": "ImageNet1K_V1",
+  "max_lr_encoder": 0.001,
+  "params": 11179586,
+  "gflops_clip": 15.51513,
+  "common": {
+    "protocol": "HMUD-ResNet-60-v2-URFD-cam0",
+    "dataset": "sinhhlee/data-fall-detection/1",
+    "excluded_camera": "URFD/cam1",
+    "excluded_clips": 31,
+    "split_sizes": {
+      "train": 797,
+      "val": 243,
+      "test": 217
+    },
+    "manifest_sha256": "d8817aba2235a57617e904a5882674c9018d31a2ff62fef1d8c62c73d5aa5d09",
+    "seed": 42,
+    "epochs": 60,
+    "batch_clips": 8,
+    "frames": 16,
+    "size": 112,
+    "sampling": "midpoint-16",
+    "resize": "letterbox-area",
+    "mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "std": [
+      0.229,
+      0.224,
+      0.225
+    ],
+    "augmentation": "clip-flip0.5-brightness0.90:1.10-contrast0.85:1.15",
+    "sampler": "inverse-sqrt-replacement",
+    "temporal_pool": "mean,max,lastQ-firstQ",
+    "dropout": 0.3,
+    "optimizer": "SGD-Nesterov",
+    "momentum": 0.9,
+    "weight_decay": 0.0005,
+    "onecycle_pct_start": 0.3,
+    "lr_div": 25.0,
+    "lr_final_div": 10000.0,
+    "max_lr_head": 0.01,
+    "smoothing": 0.1,
+    "grad_clip": 5.0,
+    "amp": true,
+    "selection": "max-val-macro-f1/min-val-ce/earliest",
+    "threshold": 0.5
+  },
+  "title": "04 · ResNet-18 fine-tune",
+  "device": "Tesla T4",
+  "torch": "2.11.0+cu130",
+  "torchvision": "0.26.0+cu130",
+  "numpy": "2.1.3",
+  "opencv": "4.14.0",
+  "run_id": "20261214T083518167742Z",
+  "resumed": false
+}

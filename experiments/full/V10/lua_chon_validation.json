@@ -1,0 +1,15 @@
+{
+  "run_id": "0ffedadf72f0_956a8e9e29",
+  "threshold": 0.5,
+  "preferred": "RGB_Delta_SE",
+  "epochs": {
+    "RGB": 29,
+    "RGB_Delta": 25,
+    "RGB_Delta_SE": 29
+  },
+  "hashes": {
+    "RGB": "aeb4bba5c05cb0e5ebe854d0b33564e83025726d69642fb3d71d5caae92a61ba",
+    "RGB_Delta": "d4362fa0fd0609cf975dab46aa67155d9ac491e0a8d0729ae9385a6dcbf1d3cf",
+    "RGB_Delta_SE": "0cd490d7270b5f4126e34b01445d8a222ef3ba4f9cbc41180a56f696617fe238"
+  }
+}

@@ -1,0 +1,6 @@
+﻿clip_path,source,video_id,group_key,duration_sec,label,Dual_p,Dual_pred,Dual_error,Dual_HN_p,Dual_HN_pred,Dual_HN_error,Dual_HN_Rank_p,Dual_HN_Rank_pred,Dual_HN_Rank_error,n_errors,Dual_case,Dual_HN_case,Dual_HN_Rank_case,Dual_to_Dual_HN_change,Dual_HN_to_Dual_HN_Rank_change,Dual_to_Dual_HN_Rank_change
+dataset_clips/test/fall/CAUCAFall_test_S9_FallForwardS9_clip1.mp4,CAUCAFall,S9_FallForwardS9,CAUCAFall/S9,3.25,1,0.4437767,0,1,0.44412717,0,1,0.44244796,0,1,3,FN,FN,FN,Cùng sai,Cùng sai,Cùng sai
+dataset_clips/test/fall/GMDCSA24_test_Subject4_Fall_14_clip1.mp4,GMDCSA24,Subject4_Fall_14,GMDCSA24/Subject4,3.24,1,0.42692313,0,1,0.4273601,0,1,0.4256371,0,1,3,FN,FN,FN,Cùng sai,Cùng sai,Cùng sai
+dataset_clips/test/fall/Le2i_test_Coffeeroom02_video64_clip1.mp4,Le2i,Coffeeroom02_video64,Le2i/Coffeeroom02,3.24,1,0.4682902,0,1,0.4681485,0,1,0.4683955,0,1,3,FN,FN,FN,Cùng sai,Cùng sai,Cùng sai
+dataset_clips/test/fall/MCFD_test_chute22_cam6_clip1.mp4,MCFD,chute22_cam6,MCFD/chute22,3.27,1,0.44093192,0,1,0.44130614,0,1,0.43967065,0,1,3,FN,FN,FN,Cùng sai,Cùng sai,Cùng sai
+dataset_clips/test/fall/URFD_test_fall-29_cam0_clip1.mp4,URFD,fall-29_cam0,URFD/fall-29,3.27,1,0.45679367,0,1,0.45667082,0,1,0.45585257,0,1,3,FN,FN,FN,Cùng sai,Cùng sai,Cùng sai

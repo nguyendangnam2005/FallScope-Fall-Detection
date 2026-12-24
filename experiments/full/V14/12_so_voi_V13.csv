@@ -1,0 +1,37 @@
+﻿reference,model,source,n,old_FP,FP,fixed_FP,new_FP,old_FN,FN,fixed_FN,new_FN,delta_macro_f1_pp
+V13_Dual,Hai nhánh V13,All,217,16,16,0,0,1,1,0,0,0.0
+V13_Dual,Hai nhánh V13,CAUCAFall,20,0,0,0,0,0,0,0,0,0.0
+V13_Dual,Hai nhánh V13,GMDCSA24,52,12,12,0,0,0,0,0,0,0.0
+V13_Dual,Hai nhánh V13,Le2i,48,0,0,0,0,0,0,0,0,0.0
+V13_Dual,Hai nhánh V13,MCFD,80,0,0,0,0,1,1,0,0,0.0
+V13_Dual,Hai nhánh V13,URFD,17,4,4,0,0,0,0,0,0,0.0
+V13_Dual,Hai nhánh + HN,All,217,16,16,0,0,1,1,0,0,0.0
+V13_Dual,Hai nhánh + HN,CAUCAFall,20,0,0,0,0,0,0,0,0,0.0
+V13_Dual,Hai nhánh + HN,GMDCSA24,52,12,12,0,0,0,0,0,0,0.0
+V13_Dual,Hai nhánh + HN,Le2i,48,0,0,0,0,0,0,0,0,0.0
+V13_Dual,Hai nhánh + HN,MCFD,80,0,0,0,0,1,1,0,0,0.0
+V13_Dual,Hai nhánh + HN,URFD,17,4,4,0,0,0,0,0,0,0.0
+V13_Dual,Hai nhánh + HN + Rank,All,217,16,16,0,0,1,1,0,0,0.0
+V13_Dual,Hai nhánh + HN + Rank,CAUCAFall,20,0,0,0,0,0,0,0,0,0.0
+V13_Dual,Hai nhánh + HN + Rank,GMDCSA24,52,12,12,0,0,0,0,0,0,0.0
+V13_Dual,Hai nhánh + HN + Rank,Le2i,48,0,0,0,0,0,0,0,0,0.0
+V13_Dual,Hai nhánh + HN + Rank,MCFD,80,0,0,0,0,1,1,0,0,0.0
+V13_Dual,Hai nhánh + HN + Rank,URFD,17,4,4,0,0,0,0,0,0,0.0
+V12_HN,Hai nhánh V13,All,217,9,16,5,12,15,1,14,0,5.1372101286288885
+V12_HN,Hai nhánh V13,CAUCAFall,20,1,0,1,0,2,0,2,0,15.037593984962406
+V12_HN,Hai nhánh V13,GMDCSA24,52,1,12,1,12,7,0,7,0,-3.839433666625336
+V12_HN,Hai nhánh V13,Le2i,48,0,0,0,0,0,0,0,0,0.0
+V12_HN,Hai nhánh V13,MCFD,80,3,0,3,0,2,1,1,0,7.543761387734193
+V12_HN,Hai nhánh V13,URFD,17,4,4,0,0,4,0,4,0,32.38095238095238
+V12_HN,Hai nhánh + HN,All,217,9,16,5,12,15,1,14,0,5.1372101286288885
+V12_HN,Hai nhánh + HN,CAUCAFall,20,1,0,1,0,2,0,2,0,15.037593984962406
+V12_HN,Hai nhánh + HN,GMDCSA24,52,1,12,1,12,7,0,7,0,-3.839433666625336
+V12_HN,Hai nhánh + HN,Le2i,48,0,0,0,0,0,0,0,0,0.0
+V12_HN,Hai nhánh + HN,MCFD,80,3,0,3,0,2,1,1,0,7.543761387734193
+V12_HN,Hai nhánh + HN,URFD,17,4,4,0,0,4,0,4,0,32.38095238095238
+V12_HN,Hai nhánh + HN + Rank,All,217,9,16,5,12,15,1,14,0,5.1372101286288885
+V12_HN,Hai nhánh + HN + Rank,CAUCAFall,20,1,0,1,0,2,0,2,0,15.037593984962406
+V12_HN,Hai nhánh + HN + Rank,GMDCSA24,52,1,12,1,12,7,0,7,0,-3.839433666625336
+V12_HN,Hai nhánh + HN + Rank,Le2i,48,0,0,0,0,0,0,0,0,0.0
+V12_HN,Hai nhánh + HN + Rank,MCFD,80,3,0,3,0,2,1,1,0,7.543761387734193
+V12_HN,Hai nhánh + HN + Rank,URFD,17,4,4,0,0,4,0,4,0,32.38095238095238

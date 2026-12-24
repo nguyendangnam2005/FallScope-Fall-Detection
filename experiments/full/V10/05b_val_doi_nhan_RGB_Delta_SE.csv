@@ -1,0 +1,12 @@
+﻿clip_path,video_id,source,group_key,label,RGB_p,RGB_pred,RGB_error,RGB_Delta_p,RGB_Delta_pred,RGB_Delta_error,RGB_Delta_SE_p,RGB_Delta_SE_pred,RGB_Delta_SE_error,RGB_case,RGB_Delta_case,RGB_Delta_SE_case,RGB_Delta_change,RGB_Delta_SE_change
+dataset_clips/val/fall/CAUCAFall_val_S8_FallLeftS8_clip1.mp4,S8_FallLeftS8,CAUCAFall,CAUCAFall/S8,1,0.51077104,1,0,0.46642026,0,1,0.5017395,1,0,TP,FN,TP,Sai mới,Sửa được
+dataset_clips/val/fall/GMDCSA24_val_Subject3_Fall_05_clip1.mp4,Subject3_Fall_05,GMDCSA24,GMDCSA24/Subject3,1,0.9155828,1,0,0.5462843,1,0,0.43515128,0,1,TP,TP,FN,Cùng đúng,Sai mới
+dataset_clips/val/fall/GMDCSA24_val_Subject3_Fall_06_clip1.mp4,Subject3_Fall_06,GMDCSA24,GMDCSA24/Subject3,1,0.8054027,1,0,0.54464626,1,0,0.43542132,0,1,TP,TP,FN,Cùng đúng,Sai mới
+dataset_clips/val/fall/MCFD_val_chute19_cam3_clip1.mp4,chute19_cam3,MCFD,MCFD/chute19,1,0.60394645,1,0,0.46386924,0,1,0.52445555,1,0,TP,FN,TP,Sai mới,Sửa được
+dataset_clips/val/fall/MCFD_val_chute19_cam7_clip1.mp4,chute19_cam7,MCFD,MCFD/chute19,1,0.7612724,1,0,0.5095813,1,0,0.47833082,0,1,TP,TP,FN,Cùng đúng,Sai mới
+dataset_clips/val/nofall/GMDCSA24_val_Subject3_ADL_09_clip2.mp4,Subject3_ADL_09,GMDCSA24,GMDCSA24/Subject3,0,0.7316821,1,1,0.30766997,0,0,0.5031814,1,1,FP,TN,FP,Sửa được,Sai mới
+dataset_clips/val/nofall/GMDCSA24_val_Subject3_ADL_22_clip1.mp4,Subject3_ADL_22,GMDCSA24,GMDCSA24/Subject3,0,0.5471767,1,1,0.5017929,1,1,0.49009833,0,0,FP,FP,TN,Cùng sai,Sửa được
+dataset_clips/val/nofall/Le2i_val_Home02_video41_clip2.mp4,Home02_video41,Le2i,Le2i/Home02,0,0.366108,0,0,0.50875765,1,1,0.36258826,0,0,TN,FP,TN,Sai mới,Sửa được
+dataset_clips/val/nofall/Le2i_val_Home02_video52_clip2.mp4,Home02_video52,Le2i,Le2i/Home02,0,0.50986546,1,1,0.5363433,1,1,0.3191479,0,0,FP,FP,TN,Cùng sai,Sửa được
+dataset_clips/val/nofall/Le2i_val_Home02_video55_clip2.mp4,Home02_video55,Le2i,Le2i/Home02,0,0.45360976,0,0,0.56566244,1,1,0.32750696,0,0,TN,FP,TN,Sai mới,Sửa được
+dataset_clips/val/nofall/MCFD_val_chute20_cam1_clip3.mp4,chute20_cam1,MCFD,MCFD/chute20,0,0.09585608,0,0,0.45974308,0,0,0.62013286,1,1,TN,TN,FP,Cùng đúng,Sai mới
